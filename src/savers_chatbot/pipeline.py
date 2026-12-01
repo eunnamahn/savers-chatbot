@@ -26,17 +26,21 @@ class Pipeline:
             return Answer(None, [], "abstain", chunks)
 
         draft = self.generator.generate(question, chunks)
+        trace = {"usage": draft.usage, "generator_raw": draft.raw, "stop_reason": draft.stop_reason}
         if not draft.answerable:
-            reason = "generator_error" if draft.parse_error else "generator_refusal"
-            return Answer(None, [], reason, chunks, usage=draft.usage)
+            if draft.parse_error and draft.stop_reason == "max_tokens":
+                reason = "generator_truncated"
+            elif draft.parse_error:
+                reason = "generator_error"
+            else:
+                reason = "generator_refusal"
+            return Answer(None, [], reason, chunks, **trace)
 
         valid, invalid = split_citations(draft.citations, chunks)
         if not valid:
             # 근거를 하나도 제대로 대지 못한 답은 내보내지 않는다.
-            return Answer(
-                None, [], "citation_invalid", chunks, usage=draft.usage, invalid_citations=invalid
-            )
-        return Answer(draft.answer, valid, None, chunks, usage=draft.usage, invalid_citations=invalid)
+            return Answer(None, [], "citation_invalid", chunks, invalid_citations=invalid, **trace)
+        return Answer(draft.answer, valid, None, chunks, invalid_citations=invalid, **trace)
 
 
 __all__ = ["Pipeline"]

@@ -12,6 +12,7 @@ RefusalReason = Literal[
     "generator_refusal",  # 모델이 근거가 질문에 답하지 않는다고 판단
     "citation_invalid",  # 모델이 답했지만 유효한 인용이 하나도 없음
     "generator_error",  # 응답을 해석할 수 없음
+    "generator_truncated",  # 출력 길이 제한에 걸려 잘림
 ]
 
 REFUSAL_MESSAGE = (
@@ -51,6 +52,7 @@ class Draft:
     usage: Usage = field(default_factory=Usage)
     raw: str = ""
     parse_error: bool = False  # 출력이 약속한 JSON이 아니었음
+    stop_reason: str | None = None  # API가 알려 준 종료 이유 (max_tokens면 잘린 것)
 
 
 @dataclass(frozen=True)
@@ -63,6 +65,8 @@ class Answer:
     retrieved: list[Chunk]
     usage: Usage = field(default_factory=Usage)
     invalid_citations: list[Citation] = field(default_factory=list)
+    generator_raw: str = ""
+    stop_reason: str | None = None
 
     @property
     def answered(self) -> bool:

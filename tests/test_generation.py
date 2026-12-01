@@ -57,3 +57,17 @@ def test_claude_generator_marks_unparseable_output():
 def test_user_message_has_question_and_ids():
     msg = build_user_message("어디로 가요?", CHUNKS)
     assert "어디로 가요?" in msg and "real-001" in msg
+
+
+def test_truncated_output_is_flagged():
+    client = FakeClient('{"answerable": true, "answer": "높은 곳으로')
+    client.create_orig = client.create
+
+    def create(**kw):
+        r = client.create_orig(**kw)
+        r.stop_reason = "max_tokens"
+        return r
+
+    client.create = create
+    d = ClaudeGenerator(client=client).generate("q", CHUNKS)
+    assert d.parse_error and d.stop_reason == "max_tokens"

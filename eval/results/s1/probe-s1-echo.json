@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:06:46.702312+00:00",
+  "generatedAt": "2026-12-01T18:28:51.501430+00:00",
   "variant": "s1-echo",
   "model": null,
   "promptVersion": null,
@@ -84,9 +84,11 @@
       "topScore": 0.1818,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0008,
+      "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-002",
@@ -111,9 +113,11 @@
       "topScore": 0.1667,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0007,
+      "latencySec": 0.0008,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-003",
@@ -140,7 +144,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-004",
@@ -165,9 +171,11 @@
       "topScore": 0.1818,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0007,
+      "latencySec": 0.0008,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-005",
@@ -194,7 +202,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-006",
@@ -209,9 +219,11 @@
       "topScore": null,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-007",
@@ -236,9 +248,11 @@
       "topScore": 0.0909,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0006,
+      "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-008",
@@ -265,7 +279,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-009",
@@ -292,7 +308,9 @@
       "citesAnchor": false,
       "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-010",
@@ -317,9 +335,11 @@
       "topScore": 0.0714,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-011",
@@ -346,7 +366,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-012",
@@ -371,9 +393,11 @@
       "topScore": 0.1667,
       "anchorRetrieved": true,
       "citesAnchor": false,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-013",
@@ -398,9 +422,11 @@
       "topScore": 0.1429,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-014",
@@ -427,7 +453,9 @@
       "citesAnchor": false,
       "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-015",
@@ -454,7 +482,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-016",
@@ -481,7 +511,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-017",
@@ -508,7 +540,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-018",
@@ -535,7 +569,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-019",
@@ -562,7 +598,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-020",
@@ -587,9 +625,11 @@
       "topScore": 0.0769,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-021",
@@ -616,7 +656,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-022",
@@ -643,7 +685,9 @@
       "citesAnchor": true,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-023",
@@ -670,7 +714,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-024",
@@ -695,9 +741,11 @@
       "topScore": 0.1667,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-025",
@@ -722,9 +770,11 @@
       "topScore": 0.1538,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0006,
+      "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-026",
@@ -749,9 +799,11 @@
       "topScore": 0.2857,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0008,
+      "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-027",
@@ -778,7 +830,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-028",
@@ -802,9 +856,11 @@
       "topScore": 0.0952,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0006,
+      "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c01",
@@ -829,9 +885,11 @@
       "topScore": 0.2222,
       "anchorRetrieved": false,
       "citesAnchor": false,
-      "latencySec": 0.0007,
+      "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c02",
@@ -858,7 +916,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c03",
@@ -883,7 +943,9 @@
       "citesAnchor": false,
       "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c04",
@@ -910,7 +972,9 @@
       "citesAnchor": false,
       "latencySec": 0.0007,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c05",
@@ -934,7 +998,9 @@
       "citesAnchor": false,
       "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     },
     {
       "id": "fr-c06",
@@ -958,7 +1024,9 @@
       "citesAnchor": false,
       "latencySec": 0.0006,
       "inputTokens": 0,
-      "outputTokens": 0
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
     }
   ]
 }

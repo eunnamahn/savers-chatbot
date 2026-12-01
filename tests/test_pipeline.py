@@ -64,3 +64,8 @@ def test_invalid_citations_are_dropped_but_answer_kept():
     draft = Draft(True, "가세요.", [Citation("c1", "높은 곳으로 이동하세요"), Citation("c1", "지어낸 문장입니다 정말로")])
     a, _ = run([CHUNK], draft)
     assert a.answered and len(a.citations) == 1 and len(a.invalid_citations) == 1
+
+
+def test_truncation_has_its_own_reason():
+    a, _ = run([CHUNK], Draft(False, None, raw='{"answerable": true, "answer": "높', parse_error=True, stop_reason="max_tokens"))
+    assert a.refusal_reason == "generator_truncated" and a.generator_raw.startswith("{")
