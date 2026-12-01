@@ -32,3 +32,13 @@ def test_echo_pipeline_matches_b0_case_by_case():
         assert row["answered"] == b0["answered"], row["id"]
         assert row["topScore"] == b0["topScore"], row["id"]
         assert row["anchorRetrieved"] == (b0["anchorRank"] is not None), row["id"]
+
+
+def test_s2_cached_retrieval_recall_and_no_regression_vs_bigram():
+    """커밋된 S2 검색 캐시: 앵커 회수율 24/28, bigram이 찾던 앵커는 하나도 잃지 않음."""
+    s2 = run("s2-echo", "none")
+    assert s2["summary"]["anchorRecallAtK"]["count"] == 24
+    s1 = {r["id"]: r for r in run("s1-echo", "none")["cases"]}
+    for row in s2["cases"]:
+        if s1[row["id"]]["anchorRetrieved"]:
+            assert row["anchorRetrieved"], row["id"]

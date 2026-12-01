@@ -31,7 +31,7 @@ for extra in (REPO / "baseline", REPO / "eval" / "baseline", REPO / "src", REPO 
 from false_refusal_set import REAL_CORPUS, load_cases  # noqa: E402
 from metrics import percentile, summarize  # noqa: E402
 
-from savers_chatbot.config import VARIANTS, build_pipeline  # noqa: E402
+from savers_chatbot.config import LLM_VARIANTS, VARIANTS, build_pipeline  # noqa: E402
 from savers_chatbot.generation import PROMPT_VERSION  # noqa: E402
 
 # 100만 토큰당 USD (2026-12 기준, 인계 문서). 모델을 바꾸면 여기도 바꾼다.
@@ -81,7 +81,7 @@ def run(variant: str, model: str) -> dict:
     cites_valid = [True] * sum(len(r["citations"]) for r in rows if r["answered"])
     cites_all = cites_valid + [False] * sum(len(r["invalidCitations"]) for r in rows)
     in_price, out_price = PRICES.get(model, (0.0, 0.0))
-    llm_used = variant == "s1"
+    llm_used = variant in LLM_VARIANTS
     cost = [
         (r["inputTokens"] * in_price + r["outputTokens"] * out_price) / 1e6 for r in rows
     ]
@@ -93,6 +93,8 @@ def run(variant: str, model: str) -> dict:
         "model": model if llm_used else None,
         "promptVersion": PROMPT_VERSION if llm_used else None,
         "probe": "team chat_answerable_v0 (34)",
+        "topK": pipeline.top_k,
+        "retriever": type(pipeline.retriever).__name__,
         "summary": {
             "falseRefusal": summarize([not r["answered"] for r in answerable]),
             "falseRefusalByReason": reasons,
@@ -101,6 +103,8 @@ def run(variant: str, model: str) -> dict:
                 [r["answered"] and not r["anchorRetrieved"] for r in answerable]
             ),
             "answeredCitingAnchor": summarize([r["citesAnchor"] for r in answerable]),
+            # 검색만의 지표: 앵커가 상위 k에 들어왔나 (생성기와 무관)
+            "anchorRecallAtK": summarize([r["anchorRetrieved"] for r in answerable]),
             "citationFaithfulness": summarize(cites_all),
             "answeredCount": len(answered),
             "latencySec": {"p50": percentile(latencies, 50), "p95": percentile(latencies, 95)},
@@ -128,6 +132,7 @@ def main() -> int:
     args = parser.parse_args()
 
     report = run(args.variant, args.model)
+    pipeline_k = report["topK"]
     out = args.out or REPO / "eval" / "results" / args.variant.split("-")[0] / f"probe-{args.variant}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -138,6 +143,7 @@ def main() -> int:
     print(f"  과소거절       {_fmt(s['underRefusal'])}")
     print(f"  엉뚱 근거 답변 {_fmt(s['answeredWithoutAnchorRetrieved'])}")
     print(f"  앵커 인용 답변 {_fmt(s['answeredCitingAnchor'])}")
+    print(f"  앵커 회수율    {_fmt(s['anchorRecallAtK'])}  (검색 상위 {pipeline_k}건)")
     print(f"  인용 충실도    {_fmt(s['citationFaithfulness'])}")
     print(f"  응답 시간      P50 {s['latencySec']['p50']:.3f}s · P95 {s['latencySec']['p95']:.3f}s")
     print(f"  비용           ${s['costUsd']['total']:.4f} (질문당 ${s['costUsd']['perQuestion']:.6f})")

@@ -16,6 +16,7 @@
 
 - 0단계 완료: 팀 엔진을 그대로 가져와 비교 기준 B0 숫자(부당 거절 1/28, 과소거절 6/6, 엉뚱 근거 9/28)를 재현했습니다. [재현 기록](eval/results/b0/REPRODUCTION.md)
 - 1단계 진행 중: S1(문자 bigram + Claude Haiku, 인용 필수, 근거가 질문에 답하지 않으면 거절) 실측 완료. 팀 프로브에서 과소거절 6/6 → 0/6, 엉뚱 근거 답변 9/28 → 2/28. 대신 검색 누락이 거절로 드러나 부당 거절 1/28 → 9/28이 됐고, 그중 8건은 검색 원인이라 S2에서 다룹니다. [S1 2차 기록](eval/results/s1/RUN2.md)
+- S2 검색(BGE-M3 ONNX + BM25, RRF) 구현: 검색만으로 앵커 회수율(상위 4) 18/28 → 24/28. LLM 실측 대기.
 
 ## 실행
 
@@ -24,6 +25,8 @@ pip install -e ".[dev]"
 python -m pytest -q                              # LLM 없음
 python eval/run_probe.py --variant s1-echo       # LLM 없음, B0와 같은 검색·보류 확인
 python eval/run_probe.py --variant s1            # ANTHROPIC_API_KEY 필요
+python eval/run_probe.py --variant s2-cached     # S2: 커밋된 검색 캐시 + LLM
+pip install -e ".[rag]" && python scripts/build_retrieval_cache.py   # S2 검색 캐시 다시 만들기 (모델 약 2.3GB)
 ```
 
 Windows에서는 `scripts\run_s1_windows.ps1`이 키를 화면에 표시하지 않고 입력받아 S1을 돌립니다.

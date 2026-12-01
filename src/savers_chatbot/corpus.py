@@ -35,3 +35,10 @@ def _cached(path: str):
 def team_passages(path: Path = CORPUS_PATH) -> list:
     """팀 `Passage` 목록. 검색기 어댑터와 평가 도구가 함께 쓴다."""
     return list(_cached(str(path)))
+
+
+def chunks() -> list:
+    """서비스용 `Chunk` 목록 (팀 청크와 같은 id·본문)."""
+    from savers_chatbot.schema import Chunk
+
+    return [Chunk(id=p.id, text=p.text, score=0.0, title=p.title, url=p.url) for p in team_passages()]
