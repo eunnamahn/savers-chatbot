@@ -1,0 +1,37 @@
+"""코퍼스 적재. 청크 경계와 id는 팀 파이프라인과 같게 맞춘다(같은 99청크, `real-000`~)."""
+
+from __future__ import annotations
+
+from functools import lru_cache
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+CORPUS_PATH = REPO_ROOT / "data" / "flood_action_manual.csv"
+
+
+@lru_cache(maxsize=1)
+def _cached(path: str):
+    # 팀 `eval/false_refusal_set.real_corpus_passages`와 같은 절차. 팀 청킹 코드를 그대로 호출한다.
+    from ai_engine.chunking import chunk_csv
+    from ai_engine.indexing import chunk_metadata
+    from ai_engine.models import Passage
+
+    passages = []
+    for index, chunk in enumerate(chunk_csv(Path(path))):
+        metadata = chunk_metadata(chunk)
+        passages.append(
+            Passage(
+                id=f"real-{index:03d}",
+                title=str(metadata["stage"]),
+                text=chunk.text,
+                score=0.0,
+                tags=[str(metadata["disaster_type"])],
+                url=chunk.url,
+            )
+        )
+    return tuple(passages)
+
+
+def team_passages(path: Path = CORPUS_PATH) -> list:
+    """팀 `Passage` 목록. 검색기 어댑터와 평가 도구가 함께 쓴다."""
+    return list(_cached(str(path)))

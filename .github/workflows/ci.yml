@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    # LLM 호출 없음. 검색·보류 회귀(s1-echo가 B0와 문항 단위로 같은지)와 단위 테스트만 돈다.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest -q
+      - run: python eval/run_probe.py --variant s1-echo --out /tmp/probe-s1-echo.json
