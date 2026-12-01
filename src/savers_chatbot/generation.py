@@ -13,18 +13,19 @@ from __future__ import annotations
 import json
 import os
 import re
+from dataclasses import replace
 from typing import Any, Protocol
 
 from savers_chatbot.schema import Chunk, Citation, Draft, Usage
 
-PROMPT_VERSION = "s1-v1"
+PROMPT_VERSION = "s1-v2"
 
 SYSTEM_PROMPT = """너는 재난 국민행동요령 안내 챗봇이다. 주민의 질문에 아래 <근거>만 보고 답한다.
 
 규칙
 1. <근거>에 있는 내용만 쓴다. 근거에 없는 사실, 수치, 기관명, 전화번호를 덧붙이지 않는다.
 2. 먼저 <근거>가 이 질문에 실제로 답하는지 판단한다. 단어가 몇 개 겹칠 뿐 질문에 답하지 않으면 답하지 않는다. 재난 행동요령과 관계없는 질문도 답하지 않는다.
-3. 답할 때는 모든 안내 문장의 근거를 citations에 넣는다. quote는 해당 근거 원문에서 글자 그대로 복사한 구절이다(고치거나 요약하지 않는다).
+3. 답할 때는 안내 문장의 근거를 citations에 넣는다(최대 3개). quote는 해당 근거 원문에서 글자 그대로 복사한 핵심 구절 하나로, 한 문장을 넘기지 않는다(고치거나 요약하지 않는다).
 4. 답은 3문장 이하, 쉬운 말, 존댓말로 쓴다. "안전합니다"처럼 안전을 단정하지 않는다.
 
 출력은 아래 JSON 객체 하나만. 설명이나 코드 블록 표시를 붙이지 않는다.
@@ -83,7 +84,8 @@ class ClaudeGenerator:
     def __init__(
         self,
         model: str = "claude-haiku-5-5",
-        max_tokens: int = 600,
+        # s1-v1의 600은 한국어 답 + 긴 인용에서 잘림이 났다(1차 실측 34건 중 7건). 여유를 둔다.
+        max_tokens: int = 1500,
         client: Any | None = None,
     ) -> None:
         if client is None:
@@ -109,10 +111,13 @@ class ClaudeGenerator:
         usage = Usage(
             input_tokens=response.usage.input_tokens, output_tokens=response.usage.output_tokens
         )
+        stop = getattr(response, "stop_reason", None)
         draft = parse_draft(raw, usage)
         if draft is None:
-            return Draft(answerable=False, answer=None, usage=usage, raw=raw, parse_error=True)
-        return draft
+            return Draft(
+                answerable=False, answer=None, usage=usage, raw=raw, parse_error=True, stop_reason=stop
+            )
+        return replace(draft, stop_reason=stop)
 
 
 class EchoGenerator:

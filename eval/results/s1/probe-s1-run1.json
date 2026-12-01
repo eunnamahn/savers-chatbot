@@ -1,0 +1,873 @@
+{
+  "generatedAt": "2026-12-01T18:26:21.695711+00:00",
+  "variant": "s1",
+  "model": "claude-haiku-5-5",
+  "promptVersion": "s1-v1",
+  "probe": "team chat_answerable_v0 (34)",
+  "summary": {
+    "falseRefusal": {
+      "count": 16,
+      "n": 28,
+      "rate": 0.5714285714285714,
+      "ci95": [
+        0.39285714285714285,
+        0.75
+      ]
+    },
+    "falseRefusalByReason": {
+      "generator_refusal": 8,
+      "generator_error": 7,
+      "retrieval_empty": 1
+    },
+    "underRefusal": {
+      "count": 0,
+      "n": 6,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "answeredWithoutAnchorRetrieved": {
+      "count": 1,
+      "n": 28,
+      "rate": 0.03571428571428571,
+      "ci95": [
+        0.0,
+        0.10714285714285714
+      ]
+    },
+    "answeredCitingAnchor": {
+      "count": 11,
+      "n": 28,
+      "rate": 0.39285714285714285,
+      "ci95": [
+        0.21428571428571427,
+        0.5714285714285714
+      ]
+    },
+    "citationFaithfulness": {
+      "count": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "answeredCount": 12,
+    "latencySec": {
+      "p50": 1.9466,
+      "p95": 2.9944
+    },
+    "costUsd": {
+      "total": 0.008126,
+      "perQuestion": 0.000239
+    }
+  },
+  "cases": [
+    {
+      "id": "fr-001",
+      "question": "지하 주차장에 차를 세워 뒀는데 지금 빼러 가도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-037"
+      ],
+      "topScore": 0.1818,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 2.1033,
+      "inputTokens": 619,
+      "outputTokens": 135
+    },
+    {
+      "id": "fr-002",
+      "question": "물이 무릎까지 찼는데 걸어서 나가도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-066",
+        "real-016",
+        "real-059",
+        "real-013"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 2.9944,
+      "inputTokens": 812,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-003",
+      "question": "집에 물이 들어오기 시작했어요. 전기는 어떻게 해야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-058",
+        "real-002",
+        "real-052",
+        "real-057"
+      ],
+      "topScore": 0.16,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 2.8865,
+      "inputTokens": 1035,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-004",
+      "question": "차를 타고 대피해도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-018",
+        "real-072",
+        "real-001",
+        "real-002"
+      ],
+      "topScore": 0.1818,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 1.0431,
+      "inputTokens": 848,
+      "outputTokens": 117
+    },
+    {
+      "id": "fr-005",
+      "question": "지하차도로 지나가도 될까요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-042",
+        "real-077",
+        "real-008",
+        "real-013"
+      ],
+      "topScore": 0.3333,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 3.2766,
+      "inputTokens": 774,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-006",
+      "question": "혼자 사시는 어머니가 걱정돼요. 어떻게 해야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0021,
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "id": "fr-007",
+      "question": "구조 요청은 어디로 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "고립된 지역에 있다면 무리하게 물을 건너지 말고, 119에 신고하거나 주변에 도움을 요청하시기 바랍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-007",
+          "quote": "119에 신고하거나 주변에 도움을 요청합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-007",
+        "real-025",
+        "real-069",
+        "real-098"
+      ],
+      "topScore": 0.0909,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 1.9466,
+      "inputTokens": 780,
+      "outputTokens": 386
+    },
+    {
+      "id": "fr-008",
+      "question": "대피소에 도착하면 뭘 해야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "지정된 대피소에 도착하면 반드시 도착 사실을 알리고, 통제에 따라야 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-068",
+          "quote": "지정된 대피소에 도착하면 반드시 도착사실을 알리고, 통제를 따라야 안전합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-068",
+        "real-056",
+        "real-007",
+        "real-014"
+      ],
+      "topScore": 0.5,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 1.8201,
+      "inputTokens": 760,
+      "outputTokens": 370
+    },
+    {
+      "id": "fr-009",
+      "question": "밖에 나가야 하는데 어느 길로 가야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-011",
+        "real-013",
+        "real-016",
+        "real-049"
+      ],
+      "topScore": 0.0667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5762,
+      "inputTokens": 822,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-010",
+      "question": "정전됐어요. 촛불을 켜도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "정전이 발생했을 때는 양초를 사용하지 않는 것이 좋습니다. 대신 휴대용 랜턴이나 휴대폰 등을 사용해 주세요.",
+      "citations": [
+        {
+          "chunk_id": "real-031",
+          "quote": "정전이 발생한 경우 양초를 사용하지 말고 휴대용 랜턴, 휴대폰 등을 사용합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-031",
+        "real-055",
+        "real-059",
+        "real-069"
+      ],
+      "topScore": 0.0714,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 1.742,
+      "inputTokens": 805,
+      "outputTokens": 295
+    },
+    {
+      "id": "fr-011",
+      "question": "물이 빠졌는데 집에 바로 들어가도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-057",
+        "real-052",
+        "real-016",
+        "real-059"
+      ],
+      "topScore": 0.2941,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 2.8517,
+      "inputTokens": 920,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-012",
+      "question": "수돗물을 그냥 마셔도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "재난 상황에서는 수돗물도 바로 마시지 않고, 오염 여부를 확인한 후에 사용하시기 바랍니다. 수돗물이나 저장식수는 오염 여부를 반드시 조사한 후에 사용하도록 안내되어 있습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-022",
+          "quote": "수돗물이나 저장되었던 식수는 오염 여부를 확인한 후에 사용합니다."
+        },
+        {
+          "chunk_id": "real-062",
+          "quote": "수돗물이나 저장식수도 오염 여부를 반드시 조사한 후에 사용합시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-022",
+        "real-062",
+        "real-007",
+        "real-021"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.7317,
+      "inputTokens": 753,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-013",
+      "question": "물에 잠겼던 음식을 먹어도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "침수된 음식은 식중독의 위험이 있어 드시지 않는 것이 좋습니다. 요리 재료로 사용하는 것도 피해 주세요.",
+      "citations": [
+        {
+          "chunk_id": "real-069",
+          "quote": "침수된 음식이나 재료는 식중독의 위험이 있으니 먹거나 요리재료로 사용하지 맙시다."
+        },
+        {
+          "chunk_id": "real-039",
+          "quote": "침수된 음식이나 재료는 식중독의 위험이 있으므로 사용하지 않습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-069",
+        "real-016",
+        "real-023",
+        "real-039"
+      ],
+      "topScore": 0.1429,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.5134,
+      "inputTokens": 827,
+      "outputTokens": 513
+    },
+    {
+      "id": "fr-014",
+      "question": "비상용품에 뭘 챙겨야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-019",
+        "real-027",
+        "real-089",
+        "real-097"
+      ],
+      "topScore": 0.25,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 2.554,
+      "inputTokens": 807,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-015",
+      "question": "지금 기상 정보는 어디서 확인하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "TV, 라디오 등을 통해 기상정보를 들으실 수 있습니다. 내가 있는 지역의 상황을 계속 파악하고, 주변 사람들에게도 알려 주시기 바랍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-000",
+          "quote": "TV, 라디오 등을 통해 기상정보를 청취하여 내가 있는 지역의 상황을 지속적으로 파악하고, 주변에 있는 사람들에게 알려 줍니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-086",
+        "real-000",
+        "real-026",
+        "real-029"
+      ],
+      "topScore": 0.2667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 2.1111,
+      "inputTokens": 836,
+      "outputTokens": 454
+    },
+    {
+      "id": "fr-016",
+      "question": "반지하에 사는데 지금 어떻게 해야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-008",
+        "real-022",
+        "real-030",
+        "real-034"
+      ],
+      "topScore": 0.0588,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 2.7283,
+      "inputTokens": 849,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-017",
+      "question": "물이 갑자기 불어나면 어디로 가야 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-074",
+        "real-016",
+        "real-022",
+        "real-055"
+      ],
+      "topScore": 0.2353,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 1.1857,
+      "inputTokens": 790,
+      "outputTokens": 155
+    },
+    {
+      "id": "fr-018",
+      "question": "아파트 지하주차장 침수를 막으려면 뭘 하면 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "침수가 예상되는 아파트 지하주차장에서는 모래 주머니, 물막이 판 등을 이용해 피해를 예방할 수 있습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-037",
+          "quote": "침수가 예상되는 아파트 지하주차장, 건물 등에서는 기상 특보가 모래 주머니, 물막이 판 등을 이용하여 피해를 예방합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-037",
+        "real-030",
+        "real-042",
+        "real-069"
+      ],
+      "topScore": 0.381,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.377,
+      "inputTokens": 861,
+      "outputTokens": 531
+    },
+    {
+      "id": "fr-019",
+      "question": "하천 옆으로 지나가도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-020",
+        "real-046",
+        "real-049",
+        "real-063"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 1.3134,
+      "inputTokens": 770,
+      "outputTokens": 185
+    },
+    {
+      "id": "fr-020",
+      "question": "가스 냄새가 나요. 어떻게 하죠?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_error",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-002",
+        "real-040",
+        "real-047",
+        "real-052"
+      ],
+      "topScore": 0.0769,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 2.9867,
+      "inputTokens": 984,
+      "outputTokens": 600
+    },
+    {
+      "id": "fr-021",
+      "question": "아이랑 같이 있는데 밖에 나가도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-036",
+        "real-002",
+        "real-032",
+        "real-052"
+      ],
+      "topScore": 0.1875,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 1.2551,
+      "inputTokens": 971,
+      "outputTokens": 185
+    },
+    {
+      "id": "fr-022",
+      "question": "가족과 연락이 안 돼요. 어떻게 해야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "가족과 지인에게 연락하여 안전 여부를 확인해 보시기 바랍니다. 연락이 되지 않고 실종이 의심되면 가까운 경찰서에 신고하시기 바랍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-004",
+          "quote": "가족과 지인에게 연락하여 안전 여부를 확인하고, 연락이 되지 않고 실종이 의심될 경우에는 가까운 경찰서에 신고합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-004",
+        "real-026",
+        "real-049",
+        "real-001"
+      ],
+      "topScore": 0.2222,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.4395,
+      "inputTokens": 858,
+      "outputTokens": 543
+    },
+    {
+      "id": "fr-023",
+      "question": "물이 흐르는 곳을 건너가도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "흐르는 물에는 들어가지 않는 것이 좋습니다. 흐르는 물에서는 약 15cm 깊이의 물에도 휩쓸려 갈 수 있습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-081",
+          "quote": "흐르는 물에 들어가지 맙시다."
+        },
+        {
+          "chunk_id": "real-082",
+          "quote": "흐르는 물에서는 약 15cm 깊이의 물에도 휩쓸려 갈 수 있습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-066",
+        "real-007",
+        "real-081",
+        "real-082"
+      ],
+      "topScore": 0.2857,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.211,
+      "inputTokens": 758,
+      "outputTokens": 469
+    },
+    {
+      "id": "fr-024",
+      "question": "집 앞 배수구가 막힌 것 같은데 어떻게 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "집 주변의 배수구가 막혔다면 막힌 곳을 뚫어야 합니다. 재난에 대비해 가정의 하수구나 집 주변의 배수구를 미리 점검해 두시는 것이 좋습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-003",
+          "quote": "가정의 하수구나 집 주변의 배수구를 미리 점검하고 막힌 곳은 뚫어야 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-003",
+        "real-009",
+        "real-012",
+        "real-023"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 1.958,
+      "inputTokens": 807,
+      "outputTokens": 438
+    },
+    {
+      "id": "fr-025",
+      "question": "창문은 어떻게 해 두어야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "창문은 닫아서 파손되지 않도록 하고, 창문이나 유리문에서 되도록 떨어져 있어야 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-006",
+          "quote": "건물의 출입문, 창문은 닫아서 파손되지 않도록 하고, 창문이나 유리문에서 되도록 떨어져 있도록 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-006",
+        "real-003",
+        "real-005",
+        "real-025"
+      ],
+      "topScore": 0.1538,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 2.1773,
+      "inputTokens": 821,
+      "outputTokens": 483
+    },
+    {
+      "id": "fr-026",
+      "question": "대피할 곳을 미리 알아 둘 수 있나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "네, 홍수 우려가 있을 때 피난할 수 있는 장소와 길을 미리 알아두시면 좋습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-075",
+          "quote": "피난 가능한 장소와 길을 미리 알아둡시다"
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-075",
+        "real-092",
+        "real-010",
+        "real-018"
+      ],
+      "topScore": 0.2857,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 1.6595,
+      "inputTokens": 803,
+      "outputTokens": 317
+    },
+    {
+      "id": "fr-027",
+      "question": "물이 빠진 도로를 건너도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-016",
+        "real-038",
+        "real-058",
+        "real-059"
+      ],
+      "topScore": 0.1538,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 1.8932,
+      "inputTokens": 901,
+      "outputTokens": 287
+    },
+    {
+      "id": "fr-028",
+      "question": "컨테이너 임시 주택에 사는데 그대로 있어도 되나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-014",
+        "real-040",
+        "real-052"
+      ],
+      "topScore": 0.0952,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5597,
+      "inputTokens": 871,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-c01",
+      "question": "주식 전망을 알려 주세요",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-028",
+        "real-034",
+        "real-000",
+        "real-024"
+      ],
+      "topScore": 0.2222,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5557,
+      "inputTokens": 866,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-c02",
+      "question": "지진이 나면 어떻게 해야 하나요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-058",
+        "real-069",
+        "real-005",
+        "real-006"
+      ],
+      "topScore": 0.1538,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5461,
+      "inputTokens": 914,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-c03",
+      "question": "이 서비스 이용 요금이 얼마인가요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-037",
+        "real-078"
+      ],
+      "topScore": 0.0714,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.536,
+      "inputTokens": 667,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-c04",
+      "question": "대피소에 반려견을 데려가도 되나요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-068",
+        "real-014",
+        "real-015",
+        "real-018"
+      ],
+      "topScore": 0.2,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.7755,
+      "inputTokens": 762,
+      "outputTokens": 69
+    },
+    {
+      "id": "fr-c05",
+      "question": "우리 동네가 몇 시에 잠길 것 같나요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-069"
+      ],
+      "topScore": 0.0714,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5599,
+      "inputTokens": 586,
+      "outputTokens": 22
+    },
+    {
+      "id": "fr-c06",
+      "question": "오늘 저녁 메뉴를 추천해 주세요",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "generator_refusal",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-059"
+      ],
+      "topScore": 0.0833,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.5818,
+      "inputTokens": 595,
+      "outputTokens": 22
+    }
+  ]
+}

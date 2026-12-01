@@ -65,6 +65,9 @@ def run(variant: str, model: str) -> dict:
                 "latencySec": round(latency, 4),
                 "inputTokens": result.usage.input_tokens,
                 "outputTokens": result.usage.output_tokens,
+                "stopReason": result.stop_reason,
+                # 거절 원인을 나중에 다시 볼 수 있게 모델 원문을 남긴다 (1차 실측에는 없었음).
+                "generatorRaw": result.generator_raw,
             }
         )
 
