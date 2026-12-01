@@ -12,4 +12,8 @@
 - FastAPI 서비스, Docker, CI 회귀 테스트
 - 팀 프로브와 새 서비스 프로브로 전후를 다시 측정 (부트스트랩 95% 구간)
 
+## 진행
+
+- 0단계 완료: 팀 엔진을 그대로 가져와 비교 기준 B0 숫자(부당 거절 1/28, 과소거절 6/6, 엉뚱 근거 9/28)를 재현했습니다. [재현 기록](eval/results/b0/REPRODUCTION.md)
+
 계획: [PLAN.md](PLAN.md) · 규칙: [GUARDRAILS.md](GUARDRAILS.md) · 출처: [NOTICE.md](NOTICE.md)

@@ -10,8 +10,11 @@
 | --- | --- | --- |
 | `data/flood_action_manual.csv` | `apps/ai-engine/src/ai_engine/fixtures/flood_action_manual.csv` | 원자료: 행정안전부 국민행동요령(재난안전데이터 공유플랫폼). 팀이 내보냄 |
 | `eval/probes/chat_answerable_v0.jsonl` | `apps/ai-engine/eval/false_refusal/chat_answerable_v0.jsonl` | 안은남 (팀 QA, 거절 프로브 34건) |
+| `baseline/ai_engine/{models,guardrail,retrieval,generation,chunking,indexing,__init__}.py` | `apps/ai-engine/src/ai_engine/` 같은 이름 | 팀원 (검색기·생성기·가드레일). 수정 없음, 파일 머리에 출처 한 줄 |
+| `baseline/ai_engine/fixtures/action_manual.jsonl` | `apps/ai-engine/src/ai_engine/fixtures/action_manual.jsonl` | 팀 (10건 더미 코퍼스) |
+| `eval/baseline/{false_refusal_set,run_false_refusal_probe,test_false_refusal_set}.py` | `apps/ai-engine/eval/` 같은 이름 | 안은남 (팀 QA). 경로 상수 3곳만 수정, `[savers-chatbot]` 주석으로 표시 |
 
-비교 기준(B0)을 재현하려고 팀 엔진의 검색기(문자 bigram)와 스텁 생성기를 가져올 때도 이 표에 추가하고, 파일 머리에 원래 위치를 적습니다.
+비교 기준(B0) 재현 결과는 [eval/results/b0/REPRODUCTION.md](eval/results/b0/REPRODUCTION.md)에 있습니다. `baseline/`은 비교 기준으로만 쓰고 고치지 않습니다. 새 구현은 별도 패키지로 만듭니다.
 
 ## 이 저장소에서 새로 만드는 것
 
