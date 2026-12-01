@@ -15,5 +15,21 @@
 ## 진행
 
 - 0단계 완료: 팀 엔진을 그대로 가져와 비교 기준 B0 숫자(부당 거절 1/28, 과소거절 6/6, 엉뚱 근거 9/28)를 재현했습니다. [재현 기록](eval/results/b0/REPRODUCTION.md)
+- 1단계 진행 중: S1 생성기(Claude Haiku, 인용 필수, 근거가 질문에 답하지 않으면 거절)와 인용 검증, LLM 없는 CI 회귀 테스트.
+
+## 실행
+
+```bash
+pip install -e ".[dev]"
+python -m pytest -q                              # LLM 없음
+python eval/run_probe.py --variant s1-echo       # LLM 없음, B0와 같은 검색·보류 확인
+python eval/run_probe.py --variant s1            # ANTHROPIC_API_KEY 필요
+```
+
+Windows에서는 `scripts\run_s1_windows.ps1`이 키를 화면에 표시하지 않고 입력받아 S1을 돌립니다.
+
+## 구조
+
+`src/savers_chatbot/`: 검색(`Retriever`) → 보류(`Abstainer`) → 생성(`Generator`) → 인용 검증 → 거절. 각 단계는 프로토콜이라 변형마다 바꿔 끼웁니다. `baseline/ai_engine/`은 팀 엔진(B0) 원본으로, 비교 기준으로만 씁니다.
 
 계획: [PLAN.md](PLAN.md) · 규칙: [GUARDRAILS.md](GUARDRAILS.md) · 출처: [NOTICE.md](NOTICE.md)
