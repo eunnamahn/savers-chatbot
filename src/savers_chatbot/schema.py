@@ -28,6 +28,8 @@ class Chunk:
     score: float
     title: str = ""
     url: str | None = None
+    # 검색기가 남기는 보조 점수 (예: dense 코사인, BM25 순위). 보류 단계가 골라 쓴다.
+    signals: dict = field(default_factory=dict, compare=False, hash=False)
 
 
 @dataclass(frozen=True)

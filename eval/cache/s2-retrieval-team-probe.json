@@ -1,0 +1,3479 @@
+{
+ "generatedAt": "2026-12-01T18:37:30.689428+00:00",
+ "denseModel": "BAAI/bge-m3",
+ "sparse": "BM25(k1=1.5, b=0.75) over char bigrams",
+ "fusion": "RRF k=60",
+ "corpusFingerprint": "a84ce6109cc33c23",
+ "depth": 10,
+ "questions": "team chat_answerable_v0 (34)",
+ "results": {
+  "지하 주차장에 차를 세워 뒀는데 지금 빼러 가도 되나요?": [
+   {
+    "id": "real-037",
+    "score": 0.032018,
+    "signals": {
+     "dense": 0.511277,
+     "bm25": 13.455775,
+     "denseRank": 4,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-046",
+    "score": 0.032018,
+    "signals": {
+     "dense": 0.568371,
+     "bm25": 4.267086,
+     "denseRank": 1,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-070",
+    "score": 0.032002,
+    "signals": {
+     "dense": 0.532835,
+     "bm25": 4.950157,
+     "denseRank": 3,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-042",
+    "score": 0.030536,
+    "signals": {
+     "dense": 0.508524,
+     "bm25": 3.69917,
+     "denseRank": 6,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.02879,
+    "signals": {
+     "dense": 0.501335,
+     "bm25": 2.529898,
+     "denseRank": 8,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-066",
+    "score": 0.02781,
+    "signals": {
+     "dense": 0.473381,
+     "bm25": 3.668785,
+     "denseRank": 19,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.027402,
+    "signals": {
+     "dense": 0.481257,
+     "bm25": 2.077715,
+     "denseRank": 14,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-055",
+    "score": 0.02669,
+    "signals": {
+     "dense": 0.456026,
+     "bm25": 3.517051,
+     "denseRank": 25,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-008",
+    "score": 0.026481,
+    "signals": {
+     "dense": 0.462201,
+     "bm25": 3.014684,
+     "denseRank": 22,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-036",
+    "score": 0.025563,
+    "signals": {
+     "dense": 0.534492,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 46
+    }
+   }
+  ],
+  "물이 무릎까지 찼는데 걸어서 나가도 되나요?": [
+   {
+    "id": "real-066",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.643138,
+     "bm25": 10.694712,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.031514,
+    "signals": {
+     "dense": 0.584754,
+     "bm25": 5.225679,
+     "denseRank": 5,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.030798,
+    "signals": {
+     "dense": 0.560391,
+     "bm25": 5.009554,
+     "denseRank": 7,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-074",
+    "score": 0.028405,
+    "signals": {
+     "dense": 0.529078,
+     "bm25": 2.944453,
+     "denseRank": 13,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-063",
+    "score": 0.027149,
+    "signals": {
+     "dense": 0.495262,
+     "bm25": 3.892116,
+     "denseRank": 25,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-047",
+    "score": 0.026161,
+    "signals": {
+     "dense": 0.488563,
+     "bm25": 3.529648,
+     "denseRank": 29,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.026084,
+    "signals": {
+     "dense": 0.499768,
+     "bm25": 2.603788,
+     "denseRank": 22,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-062",
+    "score": 0.025914,
+    "signals": {
+     "dense": 0.494638,
+     "bm25": 2.757423,
+     "denseRank": 26,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.025429,
+    "signals": {
+     "dense": 0.463222,
+     "bm25": 4.517929,
+     "denseRank": 42,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.025193,
+    "signals": {
+     "dense": 0.493887,
+     "bm25": 2.164038,
+     "denseRank": 27,
+     "bm25Rank": 13
+    }
+   }
+  ],
+  "집에 물이 들어오기 시작했어요. 전기는 어떻게 해야 하나요?": [
+   {
+    "id": "real-058",
+    "score": 0.031778,
+    "signals": {
+     "dense": 0.61873,
+     "bm25": 8.283338,
+     "denseRank": 5,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-073",
+    "score": 0.031778,
+    "signals": {
+     "dense": 0.669432,
+     "bm25": 5.717779,
+     "denseRank": 1,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-052",
+    "score": 0.030835,
+    "signals": {
+     "dense": 0.651833,
+     "bm25": 4.331881,
+     "denseRank": 2,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-081",
+    "score": 0.030777,
+    "signals": {
+     "dense": 0.620428,
+     "bm25": 4.929022,
+     "denseRank": 4,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.03055,
+    "signals": {
+     "dense": 0.592502,
+     "bm25": 5.983181,
+     "denseRank": 7,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.029387,
+    "signals": {
+     "dense": 0.632744,
+     "bm25": 2.66482,
+     "denseRank": 3,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-074",
+    "score": 0.028778,
+    "signals": {
+     "dense": 0.576374,
+     "bm25": 2.944453,
+     "denseRank": 9,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-057",
+    "score": 0.028177,
+    "signals": {
+     "dense": 0.531594,
+     "bm25": 8.030668,
+     "denseRank": 23,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-071",
+    "score": 0.028139,
+    "signals": {
+     "dense": 0.608675,
+     "bm25": 2.326227,
+     "denseRank": 6,
+     "bm25Rank": 17
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.027638,
+    "signals": {
+     "dense": 0.528741,
+     "bm25": 6.517884,
+     "denseRank": 25,
+     "bm25Rank": 3
+    }
+   }
+  ],
+  "차를 타고 대피해도 되나요?": [
+   {
+    "id": "real-070",
+    "score": 0.032522,
+    "signals": {
+     "dense": 0.621677,
+     "bm25": 4.950157,
+     "denseRank": 1,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.030159,
+    "signals": {
+     "dense": 0.602804,
+     "bm25": 2.445394,
+     "denseRank": 3,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.029462,
+    "signals": {
+     "dense": 0.603342,
+     "bm25": 2.33208,
+     "denseRank": 2,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-066",
+    "score": 0.029139,
+    "signals": {
+     "dense": 0.555193,
+     "bm25": 3.668785,
+     "denseRank": 14,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.028612,
+    "signals": {
+     "dense": 0.599929,
+     "bm25": 2.10377,
+     "denseRank": 4,
+     "bm25Rank": 17
+    }
+   },
+   {
+    "id": "real-041",
+    "score": 0.028595,
+    "signals": {
+     "dense": 0.586826,
+     "bm25": 2.377748,
+     "denseRank": 8,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-072",
+    "score": 0.02758,
+    "signals": {
+     "dense": 0.531098,
+     "bm25": 3.505469,
+     "denseRank": 22,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-020",
+    "score": 0.027433,
+    "signals": {
+     "dense": 0.59948,
+     "bm25": 1.937775,
+     "denseRank": 5,
+     "bm25Rank": 23
+    }
+   },
+   {
+    "id": "real-093",
+    "score": 0.026916,
+    "signals": {
+     "dense": 0.593468,
+     "bm25": 1.916176,
+     "denseRank": 6,
+     "bm25Rank": 25
+    }
+   },
+   {
+    "id": "real-057",
+    "score": 0.026838,
+    "signals": {
+     "dense": 0.579909,
+     "bm25": 1.982467,
+     "denseRank": 9,
+     "bm25Rank": 21
+    }
+   }
+  ],
+  "지하차도로 지나가도 될까요?": [
+   {
+    "id": "real-042",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.615663,
+     "bm25": 13.106952,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-077",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.567405,
+     "bm25": 7.749424,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-060",
+    "score": 0.03101,
+    "signals": {
+     "dense": 0.550703,
+     "bm25": 3.471662,
+     "denseRank": 4,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-008",
+    "score": 0.030366,
+    "signals": {
+     "dense": 0.551215,
+     "bm25": 3.014684,
+     "denseRank": 3,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.028665,
+    "signals": {
+     "dense": 0.544672,
+     "bm25": 2.529898,
+     "denseRank": 6,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-037",
+    "score": 0.028175,
+    "signals": {
+     "dense": 0.50876,
+     "bm25": 2.603788,
+     "denseRank": 10,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-038",
+    "score": 0.027912,
+    "signals": {
+     "dense": 0.482938,
+     "bm25": 3.073382,
+     "denseRank": 17,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-073",
+    "score": 0.026901,
+    "signals": {
+     "dense": 0.469647,
+     "bm25": 3.073382,
+     "denseRank": 22,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-063",
+    "score": 0.024206,
+    "signals": {
+     "dense": 0.410349,
+     "bm25": 3.892116,
+     "denseRank": 60,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-035",
+    "score": 0.023752,
+    "signals": {
+     "dense": 0.519733,
+     "bm25": 0.0,
+     "denseRank": 9,
+     "bm25Rank": 48
+    }
+   }
+  ],
+  "혼자 사시는 어머니가 걱정돼요. 어떻게 해야 하나요?": [
+   {
+    "id": "real-072",
+    "score": 0.030118,
+    "signals": {
+     "dense": 0.490508,
+     "bm25": 3.344165,
+     "denseRank": 9,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.029643,
+    "signals": {
+     "dense": 0.531903,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.026709,
+    "signals": {
+     "dense": 0.458854,
+     "bm25": 0.0,
+     "denseRank": 18,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-004",
+    "score": 0.026585,
+    "signals": {
+     "dense": 0.454105,
+     "bm25": 0.0,
+     "denseRank": 20,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.026495,
+    "signals": {
+     "dense": 0.519309,
+     "bm25": 0.0,
+     "denseRank": 4,
+     "bm25Rank": 32
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.02607,
+    "signals": {
+     "dense": 0.439743,
+     "bm25": 0.0,
+     "denseRank": 28,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.025397,
+    "signals": {
+     "dense": 0.409712,
+     "bm25": 4.176828,
+     "denseRank": 45,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.025019,
+    "signals": {
+     "dense": 0.427158,
+     "bm25": 0.0,
+     "denseRank": 35,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-045",
+    "score": 0.024658,
+    "signals": {
+     "dense": 0.388007,
+     "bm25": 5.325633,
+     "denseRank": 61,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.024387,
+    "signals": {
+     "dense": 0.48819,
+     "bm25": 0.0,
+     "denseRank": 10,
+     "bm25Rank": 39
+    }
+   }
+  ],
+  "구조 요청은 어디로 하나요?": [
+   {
+    "id": "real-007",
+    "score": 0.032266,
+    "signals": {
+     "dense": 0.611227,
+     "bm25": 4.222369,
+     "denseRank": 1,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-004",
+    "score": 0.029199,
+    "signals": {
+     "dense": 0.53097,
+     "bm25": 0.0,
+     "denseRank": 8,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.027253,
+    "signals": {
+     "dense": 0.47942,
+     "bm25": 3.481058,
+     "denseRank": 26,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.025678,
+    "signals": {
+     "dense": 0.53249,
+     "bm25": 0.0,
+     "denseRank": 7,
+     "bm25Rank": 33
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.025678,
+    "signals": {
+     "dense": 0.539677,
+     "bm25": 0.0,
+     "denseRank": 6,
+     "bm25Rank": 35
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.025582,
+    "signals": {
+     "dense": 0.568663,
+     "bm25": 0.0,
+     "denseRank": 3,
+     "bm25Rank": 43
+    }
+   },
+   {
+    "id": "real-044",
+    "score": 0.025475,
+    "signals": {
+     "dense": 0.572403,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 47
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.025008,
+    "signals": {
+     "dense": 0.4792,
+     "bm25": 0.0,
+     "denseRank": 27,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-041",
+    "score": 0.025,
+    "signals": {
+     "dense": 0.550611,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 44
+    }
+   },
+   {
+    "id": "real-029",
+    "score": 0.024758,
+    "signals": {
+     "dense": 0.526178,
+     "bm25": 0.0,
+     "denseRank": 12,
+     "bm25Rank": 32
+    }
+   }
+  ],
+  "대피소에 도착하면 뭘 해야 하나요?": [
+   {
+    "id": "real-068",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.709489,
+     "bm25": 29.220635,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.032002,
+    "signals": {
+     "dense": 0.63329,
+     "bm25": 6.946479,
+     "denseRank": 3,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.030077,
+    "signals": {
+     "dense": 0.615788,
+     "bm25": 2.445394,
+     "denseRank": 6,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-041",
+    "score": 0.029877,
+    "signals": {
+     "dense": 0.618597,
+     "bm25": 2.377748,
+     "denseRank": 5,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-014",
+    "score": 0.029828,
+    "signals": {
+     "dense": 0.656684,
+     "bm25": 2.05351,
+     "denseRank": 2,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-018",
+    "score": 0.028219,
+    "signals": {
+     "dense": 0.5903,
+     "bm25": 2.02927,
+     "denseRank": 8,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.028175,
+    "signals": {
+     "dense": 0.590209,
+     "bm25": 2.10377,
+     "denseRank": 10,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.028139,
+    "signals": {
+     "dense": 0.573615,
+     "bm25": 3.370499,
+     "denseRank": 17,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.028125,
+    "signals": {
+     "dense": 0.626743,
+     "bm25": 1.67366,
+     "denseRank": 4,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-057",
+    "score": 0.028083,
+    "signals": {
+     "dense": 0.615775,
+     "bm25": 1.982467,
+     "denseRank": 7,
+     "bm25Rank": 16
+    }
+   }
+  ],
+  "밖에 나가야 하는데 어느 길로 가야 하나요?": [
+   {
+    "id": "real-063",
+    "score": 0.031498,
+    "signals": {
+     "dense": 0.544484,
+     "bm25": 3.892116,
+     "denseRank": 4,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-066",
+    "score": 0.030777,
+    "signals": {
+     "dense": 0.533683,
+     "bm25": 3.668785,
+     "denseRank": 6,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-077",
+    "score": 0.029551,
+    "signals": {
+     "dense": 0.499872,
+     "bm25": 5.183077,
+     "denseRank": 16,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.028405,
+    "signals": {
+     "dense": 0.507847,
+     "bm25": 2.76532,
+     "denseRank": 13,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.028382,
+    "signals": {
+     "dense": 0.509998,
+     "bm25": 2.603788,
+     "denseRank": 12,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.027912,
+    "signals": {
+     "dense": 0.498946,
+     "bm25": 2.884623,
+     "denseRank": 17,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.026754,
+    "signals": {
+     "dense": 0.523297,
+     "bm25": 0.0,
+     "denseRank": 8,
+     "bm25Rank": 23
+    }
+   },
+   {
+    "id": "real-026",
+    "score": 0.025678,
+    "signals": {
+     "dense": 0.523944,
+     "bm25": 0.0,
+     "denseRank": 7,
+     "bm25Rank": 33
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.025035,
+    "signals": {
+     "dense": 0.490223,
+     "bm25": 0.0,
+     "denseRank": 23,
+     "bm25Rank": 17
+    }
+   },
+   {
+    "id": "real-060",
+    "score": 0.024393,
+    "signals": {
+     "dense": 0.562159,
+     "bm25": 0.0,
+     "denseRank": 1,
+     "bm25Rank": 65
+    }
+   }
+  ],
+  "정전됐어요. 촛불을 켜도 되나요?": [
+   {
+    "id": "real-031",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.67091,
+     "bm25": 4.571259,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-055",
+    "score": 0.031498,
+    "signals": {
+     "dense": 0.554523,
+     "bm25": 4.004082,
+     "denseRank": 3,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.566117,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-008",
+    "score": 0.028191,
+    "signals": {
+     "dense": 0.508328,
+     "bm25": 0.0,
+     "denseRank": 9,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.027973,
+    "signals": {
+     "dense": 0.493224,
+     "bm25": 0.0,
+     "denseRank": 11,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.026882,
+    "signals": {
+     "dense": 0.437847,
+     "bm25": 4.517929,
+     "denseRank": 33,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.026154,
+    "signals": {
+     "dense": 0.470761,
+     "bm25": 0.0,
+     "denseRank": 18,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-027",
+    "score": 0.024568,
+    "signals": {
+     "dense": 0.491145,
+     "bm25": 0.0,
+     "denseRank": 13,
+     "bm25Rank": 32
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.024548,
+    "signals": {
+     "dense": 0.456959,
+     "bm25": 0.0,
+     "denseRank": 23,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.024541,
+    "signals": {
+     "dense": 0.512568,
+     "bm25": 0.0,
+     "denseRank": 7,
+     "bm25Rank": 44
+    }
+   }
+  ],
+  "물이 빠졌는데 집에 바로 들어가도 되나요?": [
+   {
+    "id": "real-057",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.675896,
+     "bm25": 19.440774,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-052",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.675301,
+     "bm25": 9.993578,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-081",
+    "score": 0.031746,
+    "signals": {
+     "dense": 0.632227,
+     "bm25": 9.858045,
+     "denseRank": 3,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.03055,
+    "signals": {
+     "dense": 0.593636,
+     "bm25": 6.009841,
+     "denseRank": 7,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.028898,
+    "signals": {
+     "dense": 0.56243,
+     "bm25": 5.761285,
+     "denseRank": 14,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-014",
+    "score": 0.026748,
+    "signals": {
+     "dense": 0.616616,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 28
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.026709,
+    "signals": {
+     "dense": 0.556489,
+     "bm25": 2.164038,
+     "denseRank": 18,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-073",
+    "score": 0.026334,
+    "signals": {
+     "dense": 0.534808,
+     "bm25": 2.792904,
+     "denseRank": 26,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.026141,
+    "signals": {
+     "dense": 0.522843,
+     "bm25": 4.517929,
+     "denseRank": 31,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.026044,
+    "signals": {
+     "dense": 0.563796,
+     "bm25": 0.0,
+     "denseRank": 13,
+     "bm25Rank": 21
+    }
+   }
+  ],
+  "수돗물을 그냥 마셔도 되나요?": [
+   {
+    "id": "real-062",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.598907,
+     "bm25": 8.64259,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-022",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.562676,
+     "bm25": 8.534173,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.031025,
+    "signals": {
+     "dense": 0.513614,
+     "bm25": 4.517929,
+     "denseRank": 6,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-021",
+    "score": 0.03101,
+    "signals": {
+     "dense": 0.518474,
+     "bm25": 3.877874,
+     "denseRank": 5,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.028543,
+    "signals": {
+     "dense": 0.438656,
+     "bm25": 3.370499,
+     "denseRank": 16,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.027497,
+    "signals": {
+     "dense": 0.422975,
+     "bm25": 1.888201,
+     "denseRank": 21,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-003",
+    "score": 0.025275,
+    "signals": {
+     "dense": 0.403118,
+     "bm25": 0.0,
+     "denseRank": 31,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.025182,
+    "signals": {
+     "dense": 0.438479,
+     "bm25": 0.0,
+     "denseRank": 17,
+     "bm25Rank": 22
+    }
+   },
+   {
+    "id": "real-039",
+    "score": 0.024634,
+    "signals": {
+     "dense": 0.50217,
+     "bm25": 0.0,
+     "denseRank": 7,
+     "bm25Rank": 43
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.024394,
+    "signals": {
+     "dense": 0.381228,
+     "bm25": 0.0,
+     "denseRank": 41,
+     "bm25Rank": 9
+    }
+   }
+  ],
+  "물에 잠겼던 음식을 먹어도 되나요?": [
+   {
+    "id": "real-069",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.652595,
+     "bm25": 8.486325,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-039",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.628583,
+     "bm25": 4.214221,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-082",
+    "score": 0.031498,
+    "signals": {
+     "dense": 0.558645,
+     "bm25": 4.168415,
+     "denseRank": 4,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-081",
+    "score": 0.030777,
+    "signals": {
+     "dense": 0.554939,
+     "bm25": 3.808453,
+     "denseRank": 6,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.029851,
+    "signals": {
+     "dense": 0.517462,
+     "bm25": 2.576157,
+     "denseRank": 7,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-078",
+    "score": 0.029236,
+    "signals": {
+     "dense": 0.490059,
+     "bm25": 3.034338,
+     "denseRank": 11,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.029199,
+    "signals": {
+     "dense": 0.504196,
+     "bm25": 2.469612,
+     "denseRank": 9,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-079",
+    "score": 0.028718,
+    "signals": {
+     "dense": 0.484258,
+     "bm25": 3.196785,
+     "denseRank": 15,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-022",
+    "score": 0.026862,
+    "signals": {
+     "dense": 0.559393,
+     "bm25": 0.0,
+     "denseRank": 3,
+     "bm25Rank": 31
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.025808,
+    "signals": {
+     "dense": 0.442078,
+     "bm25": 0.0,
+     "denseRank": 18,
+     "bm25Rank": 17
+    }
+   }
+  ],
+  "비상용품에 뭘 챙겨야 하나요?": [
+   {
+    "id": "real-027",
+    "score": 0.032266,
+    "signals": {
+     "dense": 0.746387,
+     "bm25": 8.844791,
+     "denseRank": 1,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-097",
+    "score": 0.032018,
+    "signals": {
+     "dense": 0.650391,
+     "bm25": 10.499137,
+     "denseRank": 4,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-089",
+    "score": 0.032002,
+    "signals": {
+     "dense": 0.660926,
+     "bm25": 9.737557,
+     "denseRank": 3,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-018",
+    "score": 0.031514,
+    "signals": {
+     "dense": 0.693253,
+     "bm25": 6.13222,
+     "denseRank": 2,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-019",
+    "score": 0.030777,
+    "signals": {
+     "dense": 0.580563,
+     "bm25": 7.547621,
+     "denseRank": 6,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-017",
+    "score": 0.028814,
+    "signals": {
+     "dense": 0.535959,
+     "bm25": 2.159485,
+     "denseRank": 12,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.028205,
+    "signals": {
+     "dense": 0.585511,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 18
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.028006,
+    "signals": {
+     "dense": 0.526165,
+     "bm25": 0.0,
+     "denseRank": 14,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.02632,
+    "signals": {
+     "dense": 0.50973,
+     "bm25": 0.0,
+     "denseRank": 17,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-034",
+    "score": 0.02449,
+    "signals": {
+     "dense": 0.546304,
+     "bm25": 0.0,
+     "denseRank": 10,
+     "bm25Rank": 38
+    }
+   }
+  ],
+  "지금 기상 정보는 어디서 확인하나요?": [
+   {
+    "id": "real-000",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.653064,
+     "bm25": 8.306749,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-053",
+    "score": 0.031778,
+    "signals": {
+     "dense": 0.689608,
+     "bm25": 5.058404,
+     "denseRank": 1,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-086",
+    "score": 0.030478,
+    "signals": {
+     "dense": 0.524739,
+     "bm25": 11.205275,
+     "denseRank": 11,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-026",
+    "score": 0.029572,
+    "signals": {
+     "dense": 0.516699,
+     "bm25": 6.662614,
+     "denseRank": 13,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-029",
+    "score": 0.029514,
+    "signals": {
+     "dense": 0.523628,
+     "bm25": 5.938748,
+     "denseRank": 12,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-080",
+    "score": 0.028783,
+    "signals": {
+     "dense": 0.608682,
+     "bm25": 2.661076,
+     "denseRank": 4,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.028531,
+    "signals": {
+     "dense": 0.61573,
+     "bm25": 2.339917,
+     "denseRank": 3,
+     "bm25Rank": 19
+    }
+   },
+   {
+    "id": "real-050",
+    "score": 0.028175,
+    "signals": {
+     "dense": 0.526257,
+     "bm25": 3.268823,
+     "denseRank": 10,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-024",
+    "score": 0.027826,
+    "signals": {
+     "dense": 0.539017,
+     "bm25": 2.786539,
+     "denseRank": 9,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-084",
+    "score": 0.027433,
+    "signals": {
+     "dense": 0.571891,
+     "bm25": 1.856431,
+     "denseRank": 5,
+     "bm25Rank": 23
+    }
+   }
+  ],
+  "반지하에 사는데 지금 어떻게 해야 하나요?": [
+   {
+    "id": "real-058",
+    "score": 0.030579,
+    "signals": {
+     "dense": 0.527068,
+     "bm25": 2.365431,
+     "denseRank": 3,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.029851,
+    "signals": {
+     "dense": 0.516968,
+     "bm25": 2.529898,
+     "denseRank": 7,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-042",
+    "score": 0.028125,
+    "signals": {
+     "dense": 0.48544,
+     "bm25": 3.69917,
+     "denseRank": 20,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.027972,
+    "signals": {
+     "dense": 0.516983,
+     "bm25": 0.0,
+     "denseRank": 6,
+     "bm25Rank": 18
+    }
+   },
+   {
+    "id": "real-062",
+    "score": 0.026882,
+    "signals": {
+     "dense": 0.462746,
+     "bm25": 3.927138,
+     "denseRank": 33,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-008",
+    "score": 0.026254,
+    "signals": {
+     "dense": 0.465038,
+     "bm25": 3.014684,
+     "denseRank": 32,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-011",
+    "score": 0.026044,
+    "signals": {
+     "dense": 0.495312,
+     "bm25": 0.0,
+     "denseRank": 13,
+     "bm25Rank": 21
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.025816,
+    "signals": {
+     "dense": 0.486236,
+     "bm25": 0.0,
+     "denseRank": 19,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-037",
+    "score": 0.025678,
+    "signals": {
+     "dense": 0.460196,
+     "bm25": 2.603788,
+     "denseRank": 35,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-003",
+    "score": 0.025418,
+    "signals": {
+     "dense": 0.472047,
+     "bm25": 0.0,
+     "denseRank": 24,
+     "bm25Rank": 14
+    }
+   }
+  ],
+  "물이 갑자기 불어나면 어디로 가야 하나요?": [
+   {
+    "id": "real-074",
+    "score": 0.031778,
+    "signals": {
+     "dense": 0.622423,
+     "bm25": 18.704617,
+     "denseRank": 5,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.030835,
+    "signals": {
+     "dense": 0.635739,
+     "bm25": 2.341056,
+     "denseRank": 2,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.029437,
+    "signals": {
+     "dense": 0.597576,
+     "bm25": 2.244234,
+     "denseRank": 6,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-073",
+    "score": 0.029083,
+    "signals": {
+     "dense": 0.557109,
+     "bm25": 2.792904,
+     "denseRank": 13,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.027418,
+    "signals": {
+     "dense": 0.546952,
+     "bm25": 2.164038,
+     "denseRank": 15,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-055",
+    "score": 0.027119,
+    "signals": {
+     "dense": 0.519305,
+     "bm25": 4.004082,
+     "denseRank": 27,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-072",
+    "score": 0.026547,
+    "signals": {
+     "dense": 0.537,
+     "bm25": 2.133916,
+     "denseRank": 19,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.026389,
+    "signals": {
+     "dense": 0.557122,
+     "bm25": 0.0,
+     "denseRank": 12,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-077",
+    "score": 0.025933,
+    "signals": {
+     "dense": 0.500172,
+     "bm25": 5.183077,
+     "denseRank": 42,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-062",
+    "score": 0.025568,
+    "signals": {
+     "dense": 0.509282,
+     "bm25": 2.757423,
+     "denseRank": 36,
+     "bm25Rank": 6
+    }
+   }
+  ],
+  "아파트 지하주차장 침수를 막으려면 뭘 하면 되나요?": [
+   {
+    "id": "real-037",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.733852,
+     "bm25": 26.440005,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-042",
+    "score": 0.031746,
+    "signals": {
+     "dense": 0.603984,
+     "bm25": 5.295141,
+     "denseRank": 3,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-070",
+    "score": 0.030622,
+    "signals": {
+     "dense": 0.624481,
+     "bm25": 2.50177,
+     "denseRank": 2,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-052",
+    "score": 0.028783,
+    "signals": {
+     "dense": 0.583839,
+     "bm25": 1.664195,
+     "denseRank": 4,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.028783,
+    "signals": {
+     "dense": 0.533575,
+     "bm25": 4.614399,
+     "denseRank": 16,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-046",
+    "score": 0.028043,
+    "signals": {
+     "dense": 0.529657,
+     "bm25": 4.267086,
+     "denseRank": 19,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-071",
+    "score": 0.027212,
+    "signals": {
+     "dense": 0.536651,
+     "bm25": 1.759299,
+     "denseRank": 13,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-035",
+    "score": 0.026944,
+    "signals": {
+     "dense": 0.540808,
+     "bm25": 1.448092,
+     "denseRank": 10,
+     "bm25Rank": 19
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.026646,
+    "signals": {
+     "dense": 0.513155,
+     "bm25": 4.156063,
+     "denseRank": 27,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.026129,
+    "signals": {
+     "dense": 0.482416,
+     "bm25": 6.523524,
+     "denseRank": 40,
+     "bm25Rank": 2
+    }
+   }
+  ],
+  "하천 옆으로 지나가도 되나요?": [
+   {
+    "id": "real-077",
+    "score": 0.031258,
+    "signals": {
+     "dense": 0.580734,
+     "bm25": 4.55264,
+     "denseRank": 5,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-046",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.577265,
+     "bm25": 4.742485,
+     "denseRank": 7,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-045",
+    "score": 0.030679,
+    "signals": {
+     "dense": 0.661668,
+     "bm25": 3.125991,
+     "denseRank": 1,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-074",
+    "score": 0.030214,
+    "signals": {
+     "dense": 0.623165,
+     "bm25": 3.083585,
+     "denseRank": 2,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-095",
+    "score": 0.029631,
+    "signals": {
+     "dense": 0.576086,
+     "bm25": 3.991427,
+     "denseRank": 8,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-020",
+    "score": 0.027885,
+    "signals": {
+     "dense": 0.53315,
+     "bm25": 4.261373,
+     "denseRank": 20,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.027397,
+    "signals": {
+     "dense": 0.562685,
+     "bm25": 2.781702,
+     "denseRank": 13,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-051",
+    "score": 0.027047,
+    "signals": {
+     "dense": 0.563404,
+     "bm25": 2.212991,
+     "denseRank": 12,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-035",
+    "score": 0.026993,
+    "signals": {
+     "dense": 0.574561,
+     "bm25": 1.914734,
+     "denseRank": 9,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.025152,
+    "signals": {
+     "dense": 0.489225,
+     "bm25": 4.071353,
+     "denseRank": 40,
+     "bm25Rank": 6
+    }
+   }
+  ],
+  "가스 냄새가 나요. 어떻게 하죠?": [
+   {
+    "id": "real-073",
+    "score": 0.032002,
+    "signals": {
+     "dense": 0.579522,
+     "bm25": 2.792904,
+     "denseRank": 2,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-055",
+    "score": 0.031545,
+    "signals": {
+     "dense": 0.641272,
+     "bm25": 2.244234,
+     "denseRank": 1,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.505693,
+     "bm25": 4.176828,
+     "denseRank": 7,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-054",
+    "score": 0.03101,
+    "signals": {
+     "dense": 0.53719,
+     "bm25": 2.341056,
+     "denseRank": 4,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.030579,
+    "signals": {
+     "dense": 0.565299,
+     "bm25": 2.113141,
+     "denseRank": 3,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.030331,
+    "signals": {
+     "dense": 0.500537,
+     "bm25": 2.544583,
+     "denseRank": 8,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-047",
+    "score": 0.02967,
+    "signals": {
+     "dense": 0.525951,
+     "bm25": 1.97832,
+     "denseRank": 5,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-052",
+    "score": 0.029644,
+    "signals": {
+     "dense": 0.518765,
+     "bm25": 2.101191,
+     "denseRank": 6,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-071",
+    "score": 0.029418,
+    "signals": {
+     "dense": 0.487786,
+     "bm25": 2.221267,
+     "denseRank": 9,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.026905,
+    "signals": {
+     "dense": 0.463662,
+     "bm25": 1.325792,
+     "denseRank": 18,
+     "bm25Rank": 11
+    }
+   }
+  ],
+  "아이랑 같이 있는데 밖에 나가도 되나요?": [
+   {
+    "id": "real-063",
+    "score": 0.032266,
+    "signals": {
+     "dense": 0.65474,
+     "bm25": 3.892116,
+     "denseRank": 1,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.029083,
+    "signals": {
+     "dense": 0.533336,
+     "bm25": 3.796767,
+     "denseRank": 13,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.02837,
+    "signals": {
+     "dense": 0.537831,
+     "bm25": 2.76532,
+     "denseRank": 11,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-026",
+    "score": 0.028125,
+    "signals": {
+     "dense": 0.553941,
+     "bm25": 1.615886,
+     "denseRank": 4,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-085",
+    "score": 0.027106,
+    "signals": {
+     "dense": 0.540507,
+     "bm25": 1.800638,
+     "denseRank": 10,
+     "bm25Rank": 18
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.026993,
+    "signals": {
+     "dense": 0.51232,
+     "bm25": 2.884623,
+     "denseRank": 20,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.026876,
+    "signals": {
+     "dense": 0.524153,
+     "bm25": 2.603788,
+     "denseRank": 17,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-095",
+    "score": 0.026541,
+    "signals": {
+     "dense": 0.542318,
+     "bm25": 1.496464,
+     "denseRank": 9,
+     "bm25Rank": 23
+    }
+   },
+   {
+    "id": "real-084",
+    "score": 0.026501,
+    "signals": {
+     "dense": 0.533066,
+     "bm25": 1.800638,
+     "denseRank": 14,
+     "bm25Rank": 17
+    }
+   },
+   {
+    "id": "real-036",
+    "score": 0.025484,
+    "signals": {
+     "dense": 0.466627,
+     "bm25": 8.316384,
+     "denseRank": 50,
+     "bm25Rank": 1
+    }
+   }
+  ],
+  "가족과 연락이 안 돼요. 어떻게 해야 하나요?": [
+   {
+    "id": "real-004",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.633173,
+     "bm25": 11.801759,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-026",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.593422,
+     "bm25": 9.569065,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-083",
+    "score": 0.030118,
+    "signals": {
+     "dense": 0.538207,
+     "bm25": 5.128736,
+     "denseRank": 9,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.029958,
+    "signals": {
+     "dense": 0.523699,
+     "bm25": 6.61446,
+     "denseRank": 11,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-097",
+    "score": 0.02967,
+    "signals": {
+     "dense": 0.536409,
+     "bm25": 5.128736,
+     "denseRank": 10,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-087",
+    "score": 0.029206,
+    "signals": {
+     "dense": 0.580778,
+     "bm25": 2.110709,
+     "denseRank": 3,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-089",
+    "score": 0.02885,
+    "signals": {
+     "dense": 0.510387,
+     "bm25": 4.756712,
+     "denseRank": 13,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-091",
+    "score": 0.027972,
+    "signals": {
+     "dense": 0.575773,
+     "bm25": 1.649654,
+     "denseRank": 6,
+     "bm25Rank": 18
+    }
+   },
+   {
+    "id": "real-088",
+    "score": 0.027864,
+    "signals": {
+     "dense": 0.548821,
+     "bm25": 2.110709,
+     "denseRank": 8,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-092",
+    "score": 0.027206,
+    "signals": {
+     "dense": 0.486348,
+     "bm25": 4.644414,
+     "denseRank": 20,
+     "bm25Rank": 8
+    }
+   }
+  ],
+  "물이 흐르는 곳을 건너가도 되나요?": [
+   {
+    "id": "real-066",
+    "score": 0.032522,
+    "signals": {
+     "dense": 0.635317,
+     "bm25": 13.186176,
+     "denseRank": 2,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-081",
+    "score": 0.032522,
+    "signals": {
+     "dense": 0.708964,
+     "bm25": 9.858045,
+     "denseRank": 1,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-082",
+    "score": 0.030159,
+    "signals": {
+     "dense": 0.585087,
+     "bm25": 7.955341,
+     "denseRank": 10,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-038",
+    "score": 0.030077,
+    "signals": {
+     "dense": 0.592509,
+     "bm25": 4.376898,
+     "denseRank": 7,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.02971,
+    "signals": {
+     "dense": 0.57136,
+     "bm25": 7.931156,
+     "denseRank": 11,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-074",
+    "score": 0.028814,
+    "signals": {
+     "dense": 0.57014,
+     "bm25": 2.944453,
+     "denseRank": 12,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.027072,
+    "signals": {
+     "dense": 0.554221,
+     "bm25": 2.341056,
+     "denseRank": 17,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.026389,
+    "signals": {
+     "dense": 0.550831,
+     "bm25": 2.244234,
+     "denseRank": 20,
+     "bm25Rank": 12
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.024908,
+    "signals": {
+     "dense": 0.48355,
+     "bm25": 4.517929,
+     "denseRank": 45,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-062",
+    "score": 0.024493,
+    "signals": {
+     "dense": 0.487203,
+     "bm25": 2.757423,
+     "denseRank": 40,
+     "bm25Rank": 9
+    }
+   }
+  ],
+  "집 앞 배수구가 막힌 것 같은데 어떻게 하나요?": [
+   {
+    "id": "real-003",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.732801,
+     "bm25": 14.391027,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-012",
+    "score": 0.031258,
+    "signals": {
+     "dense": 0.622394,
+     "bm25": 3.729302,
+     "denseRank": 5,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-033",
+    "score": 0.029877,
+    "signals": {
+     "dense": 0.606899,
+     "bm25": 2.506191,
+     "denseRank": 9,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-009",
+    "score": 0.029514,
+    "signals": {
+     "dense": 0.598962,
+     "bm25": 3.120195,
+     "denseRank": 12,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-021",
+    "score": 0.027894,
+    "signals": {
+     "dense": 0.648556,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 25
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.026044,
+    "signals": {
+     "dense": 0.573442,
+     "bm25": 0.0,
+     "denseRank": 21,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.025019,
+    "signals": {
+     "dense": 0.542008,
+     "bm25": 0.0,
+     "denseRank": 35,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.024837,
+    "signals": {
+     "dense": 0.549684,
+     "bm25": 0.0,
+     "denseRank": 33,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.024676,
+    "signals": {
+     "dense": 0.502193,
+     "bm25": 4.517929,
+     "denseRank": 57,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-023",
+    "score": 0.024497,
+    "signals": {
+     "dense": 0.525561,
+     "bm25": 2.437664,
+     "denseRank": 47,
+     "bm25Rank": 6
+    }
+   }
+  ],
+  "창문은 어떻게 해 두어야 하나요?": [
+   {
+    "id": "real-006",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.692065,
+     "bm25": 8.358945,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-055",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.624462,
+     "bm25": 2.956643,
+     "denseRank": 2,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.031025,
+    "signals": {
+     "dense": 0.572864,
+     "bm25": 2.987533,
+     "denseRank": 3,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-047",
+    "score": 0.030331,
+    "signals": {
+     "dense": 0.571345,
+     "bm25": 2.606318,
+     "denseRank": 4,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-098",
+    "score": 0.029572,
+    "signals": {
+     "dense": 0.478774,
+     "bm25": 4.267086,
+     "denseRank": 13,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.029469,
+    "signals": {
+     "dense": 0.485072,
+     "bm25": 3.481058,
+     "denseRank": 11,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-003",
+    "score": 0.02782,
+    "signals": {
+     "dense": 0.462018,
+     "bm25": 4.112325,
+     "denseRank": 22,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.02643,
+    "signals": {
+     "dense": 0.4658,
+     "bm25": 0.0,
+     "denseRank": 21,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-000",
+    "score": 0.02605,
+    "signals": {
+     "dense": 0.459785,
+     "bm25": 0.0,
+     "denseRank": 25,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-033",
+    "score": 0.02399,
+    "signals": {
+     "dense": 0.481453,
+     "bm25": 0.0,
+     "denseRank": 12,
+     "bm25Rank": 39
+    }
+   }
+  ],
+  "대피할 곳을 미리 알아 둘 수 있나요?": [
+   {
+    "id": "real-075",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.728645,
+     "bm25": 14.053766,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-088",
+    "score": 0.031514,
+    "signals": {
+     "dense": 0.681302,
+     "bm25": 6.918056,
+     "denseRank": 2,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-034",
+    "score": 0.030777,
+    "signals": {
+     "dense": 0.627738,
+     "bm25": 4.769819,
+     "denseRank": 4,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.029514,
+    "signals": {
+     "dense": 0.597045,
+     "bm25": 7.225291,
+     "denseRank": 12,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-018",
+    "score": 0.029031,
+    "signals": {
+     "dense": 0.577799,
+     "bm25": 7.881196,
+     "denseRank": 16,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.027885,
+    "signals": {
+     "dense": 0.626448,
+     "bm25": 2.33208,
+     "denseRank": 5,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-092",
+    "score": 0.027757,
+    "signals": {
+     "dense": 0.543033,
+     "bm25": 12.063055,
+     "denseRank": 26,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-017",
+    "score": 0.027693,
+    "signals": {
+     "dense": 0.611941,
+     "bm25": 2.666245,
+     "denseRank": 8,
+     "bm25Rank": 17
+    }
+   },
+   {
+    "id": "real-068",
+    "score": 0.027638,
+    "signals": {
+     "dense": 0.650282,
+     "bm25": 2.02927,
+     "denseRank": 3,
+     "bm25Rank": 25
+    }
+   },
+   {
+    "id": "real-041",
+    "score": 0.027151,
+    "signals": {
+     "dense": 0.608778,
+     "bm25": 2.377748,
+     "denseRank": 9,
+     "bm25Rank": 19
+    }
+   }
+  ],
+  "물이 빠진 도로를 건너도 되나요?": [
+   {
+    "id": "real-038",
+    "score": 0.032266,
+    "signals": {
+     "dense": 0.690631,
+     "bm25": 7.450281,
+     "denseRank": 3,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-060",
+    "score": 0.030835,
+    "signals": {
+     "dense": 0.603449,
+     "bm25": 6.849031,
+     "denseRank": 8,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-077",
+    "score": 0.030679,
+    "signals": {
+     "dense": 0.715319,
+     "bm25": 3.196785,
+     "denseRank": 1,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.030159,
+    "signals": {
+     "dense": 0.569387,
+     "bm25": 6.009841,
+     "denseRank": 10,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-016",
+    "score": 0.029274,
+    "signals": {
+     "dense": 0.557649,
+     "bm25": 5.761285,
+     "denseRank": 12,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-042",
+    "score": 0.028718,
+    "signals": {
+     "dense": 0.626486,
+     "bm25": 2.217414,
+     "denseRank": 5,
+     "bm25Rank": 15
+    }
+   },
+   {
+    "id": "real-066",
+    "score": 0.028665,
+    "signals": {
+     "dense": 0.621338,
+     "bm25": 2.341056,
+     "denseRank": 6,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.028039,
+    "signals": {
+     "dense": 0.555429,
+     "bm25": 3.708787,
+     "denseRank": 15,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-074",
+    "score": 0.026743,
+    "signals": {
+     "dense": 0.531148,
+     "bm25": 2.944453,
+     "denseRank": 19,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-069",
+    "score": 0.026553,
+    "signals": {
+     "dense": 0.514801,
+     "bm25": 4.517929,
+     "denseRank": 26,
+     "bm25Rank": 7
+    }
+   }
+  ],
+  "컨테이너 임시 주택에 사는데 그대로 있어도 되나요?": [
+   {
+    "id": "real-052",
+    "score": 0.032258,
+    "signals": {
+     "dense": 0.483229,
+     "bm25": 6.691776,
+     "denseRank": 2,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-028",
+    "score": 0.031319,
+    "signals": {
+     "dense": 0.505676,
+     "bm25": 3.77019,
+     "denseRank": 1,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.030366,
+    "signals": {
+     "dense": 0.482068,
+     "bm25": 2.259365,
+     "denseRank": 3,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-071",
+    "score": 0.03009,
+    "signals": {
+     "dense": 0.465019,
+     "bm25": 2.444339,
+     "denseRank": 5,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-014",
+    "score": 0.029907,
+    "signals": {
+     "dense": 0.428847,
+     "bm25": 7.478974,
+     "denseRank": 14,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-062",
+    "score": 0.028718,
+    "signals": {
+     "dense": 0.425822,
+     "bm25": 3.927138,
+     "denseRank": 15,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.028612,
+    "signals": {
+     "dense": 0.422232,
+     "bm25": 4.098087,
+     "denseRank": 17,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-047",
+    "score": 0.028169,
+    "signals": {
+     "dense": 0.435478,
+     "bm25": 2.176993,
+     "denseRank": 11,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-044",
+    "score": 0.027444,
+    "signals": {
+     "dense": 0.424819,
+     "bm25": 2.176993,
+     "denseRank": 16,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.027273,
+    "signals": {
+     "dense": 0.435763,
+     "bm25": 0.0,
+     "denseRank": 10,
+     "bm25Rank": 17
+    }
+   }
+  ],
+  "주식 전망을 알려 주세요": [
+   {
+    "id": "real-000",
+    "score": 0.029631,
+    "signals": {
+     "dense": 0.440771,
+     "bm25": 2.384185,
+     "denseRank": 8,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-024",
+    "score": 0.029437,
+    "signals": {
+     "dense": 0.43748,
+     "bm25": 2.940483,
+     "denseRank": 10,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-011",
+    "score": 0.027885,
+    "signals": {
+     "dense": 0.459039,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 20
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.027273,
+    "signals": {
+     "dense": 0.424858,
+     "bm25": 0.0,
+     "denseRank": 17,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.025992,
+    "signals": {
+     "dense": 0.427229,
+     "bm25": 0.0,
+     "denseRank": 15,
+     "bm25Rank": 19
+    }
+   },
+   {
+    "id": "real-035",
+    "score": 0.025987,
+    "signals": {
+     "dense": 0.413511,
+     "bm25": 2.123105,
+     "denseRank": 27,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.024954,
+    "signals": {
+     "dense": 0.410387,
+     "bm25": 0.0,
+     "denseRank": 32,
+     "bm25Rank": 11
+    }
+   },
+   {
+    "id": "real-034",
+    "score": 0.024604,
+    "signals": {
+     "dense": 0.372122,
+     "bm25": 4.745579,
+     "denseRank": 58,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.024451,
+    "signals": {
+     "dense": 0.432452,
+     "bm25": 0.0,
+     "denseRank": 13,
+     "bm25Rank": 33
+    }
+   },
+   {
+    "id": "real-008",
+    "score": 0.024223,
+    "signals": {
+     "dense": 0.412745,
+     "bm25": 0.0,
+     "denseRank": 29,
+     "bm25Rank": 17
+    }
+   }
+  ],
+  "지진이 나면 어떻게 해야 하나요?": [
+   {
+    "id": "real-087",
+    "score": 0.030331,
+    "signals": {
+     "dense": 0.56804,
+     "bm25": 1.391017,
+     "denseRank": 4,
+     "bm25Rank": 8
+    }
+   },
+   {
+    "id": "real-061",
+    "score": 0.029274,
+    "signals": {
+     "dense": 0.538253,
+     "bm25": 1.427281,
+     "denseRank": 12,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-049",
+    "score": 0.028177,
+    "signals": {
+     "dense": 0.582255,
+     "bm25": 1.066,
+     "denseRank": 2,
+     "bm25Rank": 23
+    }
+   },
+   {
+    "id": "real-058",
+    "score": 0.027757,
+    "signals": {
+     "dense": 0.514624,
+     "bm25": 3.034243,
+     "denseRank": 26,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.02605,
+    "signals": {
+     "dense": 0.547192,
+     "bm25": 1.03575,
+     "denseRank": 10,
+     "bm25Rank": 25
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.025486,
+    "signals": {
+     "dense": 0.564131,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 39
+    }
+   },
+   {
+    "id": "real-063",
+    "score": 0.02442,
+    "signals": {
+     "dense": 0.481323,
+     "bm25": 1.593447,
+     "denseRank": 57,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.024147,
+    "signals": {
+     "dense": 0.508477,
+     "bm25": 1.180975,
+     "denseRank": 31,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.024145,
+    "signals": {
+     "dense": 0.610489,
+     "bm25": 0.0,
+     "denseRank": 1,
+     "bm25Rank": 69
+    }
+   },
+   {
+    "id": "real-011",
+    "score": 0.024085,
+    "signals": {
+     "dense": 0.54456,
+     "bm25": 0.0,
+     "denseRank": 11,
+     "bm25Rank": 40
+    }
+   }
+  ],
+  "이 서비스 이용 요금이 얼마인가요?": [
+   {
+    "id": "real-001",
+    "score": 0.030118,
+    "signals": {
+     "dense": 0.404521,
+     "bm25": 0.0,
+     "denseRank": 9,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-000",
+    "score": 0.029958,
+    "signals": {
+     "dense": 0.397122,
+     "bm25": 0.0,
+     "denseRank": 11,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-010",
+    "score": 0.029572,
+    "signals": {
+     "dense": 0.419743,
+     "bm25": 0.0,
+     "denseRank": 3,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-011",
+    "score": 0.027402,
+    "signals": {
+     "dense": 0.397088,
+     "bm25": 0.0,
+     "denseRank": 12,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-027",
+    "score": 0.02724,
+    "signals": {
+     "dense": 0.423991,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 30
+    }
+   },
+   {
+    "id": "real-026",
+    "score": 0.026387,
+    "signals": {
+     "dense": 0.408439,
+     "bm25": 0.0,
+     "denseRank": 6,
+     "bm25Rank": 29
+    }
+   },
+   {
+    "id": "real-040",
+    "score": 0.026197,
+    "signals": {
+     "dense": 0.454034,
+     "bm25": 0.0,
+     "denseRank": 1,
+     "bm25Rank": 42
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.026137,
+    "signals": {
+     "dense": 0.372997,
+     "bm25": 0.0,
+     "denseRank": 33,
+     "bm25Rank": 5
+    }
+   },
+   {
+    "id": "real-037",
+    "score": 0.025563,
+    "signals": {
+     "dense": 0.363672,
+     "bm25": 3.311608,
+     "denseRank": 46,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-029",
+    "score": 0.025155,
+    "signals": {
+     "dense": 0.403878,
+     "bm25": 0.0,
+     "denseRank": 10,
+     "bm25Rank": 32
+    }
+   }
+  ],
+  "대피소에 반려견을 데려가도 되나요?": [
+   {
+    "id": "real-068",
+    "score": 0.032787,
+    "signals": {
+     "dense": 0.573828,
+     "bm25": 10.615769,
+     "denseRank": 1,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-032",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.546902,
+     "bm25": 2.445394,
+     "denseRank": 2,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-041",
+    "score": 0.030118,
+    "signals": {
+     "dense": 0.540284,
+     "bm25": 2.377748,
+     "denseRank": 4,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-014",
+    "score": 0.029387,
+    "signals": {
+     "dense": 0.54053,
+     "bm25": 2.05351,
+     "denseRank": 3,
+     "bm25Rank": 14
+    }
+   },
+   {
+    "id": "real-034",
+    "score": 0.028309,
+    "signals": {
+     "dense": 0.51345,
+     "bm25": 2.003628,
+     "denseRank": 6,
+     "bm25Rank": 16
+    }
+   },
+   {
+    "id": "real-015",
+    "score": 0.028191,
+    "signals": {
+     "dense": 0.501449,
+     "bm25": 2.10377,
+     "denseRank": 9,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-056",
+    "score": 0.027619,
+    "signals": {
+     "dense": 0.483297,
+     "bm25": 2.33208,
+     "denseRank": 15,
+     "bm25Rank": 10
+    }
+   },
+   {
+    "id": "real-093",
+    "score": 0.027364,
+    "signals": {
+     "dense": 0.50435,
+     "bm25": 1.916176,
+     "denseRank": 8,
+     "bm25Rank": 19
+    }
+   },
+   {
+    "id": "real-030",
+    "score": 0.0272,
+    "signals": {
+     "dense": 0.454028,
+     "bm25": 2.704933,
+     "denseRank": 23,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-020",
+    "score": 0.027106,
+    "signals": {
+     "dense": 0.501281,
+     "bm25": 1.937775,
+     "denseRank": 10,
+     "bm25Rank": 18
+    }
+   }
+  ],
+  "우리 동네가 몇 시에 잠길 것 같나요?": [
+   {
+    "id": "real-000",
+    "score": 0.031054,
+    "signals": {
+     "dense": 0.421023,
+     "bm25": 0.0,
+     "denseRank": 7,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-024",
+    "score": 0.027757,
+    "signals": {
+     "dense": 0.454065,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 26
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.02748,
+    "signals": {
+     "dense": 0.398698,
+     "bm25": 0.0,
+     "denseRank": 17,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.026646,
+    "signals": {
+     "dense": 0.421376,
+     "bm25": 0.0,
+     "denseRank": 6,
+     "bm25Rank": 27
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.026077,
+    "signals": {
+     "dense": 0.377464,
+     "bm25": 0.0,
+     "denseRank": 38,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-004",
+    "score": 0.025678,
+    "signals": {
+     "dense": 0.380677,
+     "bm25": 0.0,
+     "denseRank": 35,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-005",
+    "score": 0.025564,
+    "signals": {
+     "dense": 0.382406,
+     "bm25": 0.0,
+     "denseRank": 34,
+     "bm25Rank": 7
+    }
+   },
+   {
+    "id": "real-011",
+    "score": 0.025327,
+    "signals": {
+     "dense": 0.388448,
+     "bm25": 0.0,
+     "denseRank": 26,
+     "bm25Rank": 13
+    }
+   },
+   {
+    "id": "real-063",
+    "score": 0.023873,
+    "signals": {
+     "dense": 0.433032,
+     "bm25": 0.0,
+     "denseRank": 3,
+     "bm25Rank": 65
+    }
+   },
+   {
+    "id": "real-020",
+    "score": 0.023184,
+    "signals": {
+     "dense": 0.383763,
+     "bm25": 0.0,
+     "denseRank": 31,
+     "bm25Rank": 22
+    }
+   }
+  ],
+  "오늘 저녁 메뉴를 추천해 주세요": [
+   {
+    "id": "real-024",
+    "score": 0.027013,
+    "signals": {
+     "dense": 0.453394,
+     "bm25": 0.0,
+     "denseRank": 5,
+     "bm25Rank": 26
+    }
+   },
+   {
+    "id": "real-007",
+    "score": 0.026257,
+    "signals": {
+     "dense": 0.417031,
+     "bm25": 0.0,
+     "denseRank": 25,
+     "bm25Rank": 9
+    }
+   },
+   {
+    "id": "real-000",
+    "score": 0.02623,
+    "signals": {
+     "dense": 0.393904,
+     "bm25": 0.0,
+     "denseRank": 39,
+     "bm25Rank": 2
+    }
+   },
+   {
+    "id": "real-001",
+    "score": 0.026182,
+    "signals": {
+     "dense": 0.398693,
+     "bm25": 0.0,
+     "denseRank": 37,
+     "bm25Rank": 3
+    }
+   },
+   {
+    "id": "real-025",
+    "score": 0.02578,
+    "signals": {
+     "dense": 0.445596,
+     "bm25": 0.0,
+     "denseRank": 10,
+     "bm25Rank": 27
+    }
+   },
+   {
+    "id": "real-059",
+    "score": 0.025243,
+    "signals": {
+     "dense": 0.374214,
+     "bm25": 4.176828,
+     "denseRank": 53,
+     "bm25Rank": 1
+    }
+   },
+   {
+    "id": "real-002",
+    "score": 0.024799,
+    "signals": {
+     "dense": 0.380827,
+     "bm25": 0.0,
+     "denseRank": 49,
+     "bm25Rank": 4
+    }
+   },
+   {
+    "id": "real-065",
+    "score": 0.02433,
+    "signals": {
+     "dense": 0.498569,
+     "bm25": 0.0,
+     "denseRank": 1,
+     "bm25Rank": 66
+    }
+   },
+   {
+    "id": "real-004",
+    "score": 0.024242,
+    "signals": {
+     "dense": 0.379898,
+     "bm25": 0.0,
+     "denseRank": 50,
+     "bm25Rank": 6
+    }
+   },
+   {
+    "id": "real-063",
+    "score": 0.024194,
+    "signals": {
+     "dense": 0.469122,
+     "bm25": 0.0,
+     "denseRank": 2,
+     "bm25Rank": 64
+    }
+   }
+  ]
+ }
+}
