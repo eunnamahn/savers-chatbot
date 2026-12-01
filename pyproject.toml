@@ -1,0 +1,14 @@
+[project]
+name = "savers-chatbot"
+version = "0.0.1"
+description = "SAVERS 주민 챗봇(국민행동요령 RAG) 개인 후속"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+# baseline/ = 팀 엔진(B0), eval/baseline/ = 팀 프로브 실행기. 둘 다 NOTICE.md 참고.
+pythonpath = ["baseline", "eval/baseline"]
+testpaths = ["eval/baseline"]
