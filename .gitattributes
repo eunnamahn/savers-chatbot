@@ -1,4 +1,5 @@
 # 프로브·분할·결과 파일은 OS와 상관없이 LF로 둔다 (Windows git의 CRLF 변환이 해시를 바꾸지 않게).
 *.jsonl text eol=lf
 *.json  text eol=lf
-*.csv   text eol=lf
+# 코퍼스 원본은 팀 저장소와 바이트까지 같게 둔다 (변환 금지)
+data/*.csv -text
