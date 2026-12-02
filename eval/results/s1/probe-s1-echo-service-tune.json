@@ -1,0 +1,987 @@
+{
+  "generatedAt": "2026-12-02T05:52:57.468796+00:00",
+  "variant": "s1-echo",
+  "model": null,
+  "promptVersion": null,
+  "probe": "service_probe_v1 tune (34)",
+  "topK": 4,
+  "retriever": "TeamBigramRetriever",
+  "summary": {
+    "falseRefusal": {
+      "count": 1,
+      "n": 22,
+      "rate": 0.045454545454545456,
+      "ci95": [
+        0.0,
+        0.13636363636363635
+      ]
+    },
+    "falseRefusalByReason": {
+      "retrieval_empty": 1
+    },
+    "underRefusal": {
+      "count": 7,
+      "n": 12,
+      "rate": 0.5833333333333334,
+      "ci95": [
+        0.3333333333333333,
+        0.8333333333333334
+      ]
+    },
+    "answeredWithoutAnchorRetrieved": {
+      "count": 5,
+      "n": 22,
+      "rate": 0.22727272727272727,
+      "ci95": [
+        0.09090909090909091,
+        0.4090909090909091
+      ]
+    },
+    "answeredCitingAnchor": {
+      "count": 14,
+      "n": 22,
+      "rate": 0.6363636363636364,
+      "ci95": [
+        0.45454545454545453,
+        0.8181818181818182
+      ]
+    },
+    "anchorRecallAtK": {
+      "count": 16,
+      "n": 22,
+      "rate": 0.7272727272727273,
+      "ci95": [
+        0.5454545454545454,
+        0.9090909090909091
+      ]
+    },
+    "citationFaithfulness": {
+      "count": 28,
+      "n": 28,
+      "rate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "answeredCount": 21,
+    "latencySec": {
+      "p50": 0.0005,
+      "p95": 0.0006
+    },
+    "costUsd": {
+      "total": 0.0,
+      "perQuestion": 0.0
+    }
+  },
+  "cases": [
+    {
+      "id": "sp-a001",
+      "question": "비 많이 온다는 예보가 떴는데 집 주변 배수구는 미리 봐 둬야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 가정의 하수구나 집 주변의 배수구를 미리 점검하고 막힌 곳은 뚫어야 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-003",
+          "quote": "- 가정의 하수구나 집 주변의 배수구를 미리 점검하고 막힌 곳은 뚫어야 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-003",
+        "real-009",
+        "real-048",
+        "real-058"
+      ],
+      "topScore": 0.1852,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0006,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a003",
+      "question": "비가 엄청 오는데 논에 물꼬 보러 지금 나가도 될까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 농촌지역에서는 논둑이나 물꼬를 보러 나가지 않습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-013",
+          "quote": "- 농촌지역에서는 논둑이나 물꼬를 보러 나가지 않습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-013"
+      ],
+      "topScore": 0.1429,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a005",
+      "question": "비가 그쳤는데 논에 벼가 다 쓰러졌어요. 어떻게 하나요?",
+      "shouldAnswer": true,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a008",
+      "question": "비 때문에 단수될 수도 있다는데 미리 해 둘 게 있을까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 상수도 공급이 중단 될 수 있으므로, 욕조 등에 미리 물을 받아둡니다.",
+      "citations": [
+        {
+          "chunk_id": "real-021",
+          "quote": "- 상수도 공급이 중단 될 수 있으므로, 욕조 등에 미리 물을 받아둡니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-021",
+        "real-044",
+        "real-051",
+        "real-058"
+      ],
+      "topScore": 0.1364,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0006,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a010",
+      "question": "부모님이 연세가 많으신데 비 많이 올 때 제가 챙길 게 있을까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 물이 빠져나가고 있을 때에는 기름이나 동물 사체 등 오염된 경우가 많으므로 물에서 멀리 떨어져 있도록 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-016",
+          "quote": "- 물이 빠져나가고 있을 때에는 기름이나 동물 사체 등 오염된 경우가 많으므로 물에서 멀리 떨어져 있도록 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-016",
+        "real-032",
+        "real-059"
+      ],
+      "topScore": 0.12,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a012",
+      "question": "폭우 중에 베란다 유리창 앞에 있어도 괜찮을까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- TV, 라디오 등을 통해 기상정보를 청취하여 내가 있는 지역의 상황을 지속적으로 파악하고, 주변에 있는 사람들에게 알려 줍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-000",
+          "quote": "- TV, 라디오 등을 통해 기상정보를 청취하여 내가 있는 지역의 상황을 지속적으로 파악하고, 주변에 있는 사람들에게 알려 줍니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-000",
+        "real-006",
+        "real-026",
+        "real-028"
+      ],
+      "topScore": 0.05,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a025",
+      "question": "옆집 할머니가 혼자 사시는데 대피를 어떻게 도와드리면 되죠?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "피해가 예상되는 지역 주민은 대피 준비를 하고 물이 집안으로 흘러가는 것을 막기 위한 모래주머니나 튜브 등을 준비해둡시다.",
+      "citations": [
+        {
+          "chunk_id": "real-072",
+          "quote": "피해가 예상되는 지역 주민은 대피 준비를 하고 물이 집안으로 흘러가는 것을 막기 위한 모래주머니나 튜브 등을 준비해둡시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-072"
+      ],
+      "topScore": 0.08,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a027",
+      "question": "호우특보 중에 차량은 어떻게 운행해야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 차량은 속도를 줄여 운행하고, 개울가, 하천변, 해안가 등 급류에 휩쓸릴 수 있는 지역이나 침수 위험지역에는 접근하지 말고 주변에 있는 사람들에게 알려 줍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-035",
+          "quote": "- 차량은 속도를 줄여 운행하고, 개울가, 하천변, 해안가 등 급류에 휩쓸릴 수 있는 지역이나 침수 위험지역에는 접근하지 말고 주변에 있는 사람들에게 알려 줍니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-035",
+        "real-048",
+        "real-046",
+        "real-050"
+      ],
+      "topScore": 0.1579,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a031",
+      "question": "물에 잠겼던 다리로 지나가도 될까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 물이 빠져나가고 있을 때에는 기름이나 동물 사체 등 오염된 경우가 많으므로 물에서 멀리 떨어져 있도록 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-016",
+          "quote": "- 물이 빠져나가고 있을 때에는 기름이나 동물 사체 등 오염된 경우가 많으므로 물에서 멀리 떨어져 있도록 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-016",
+        "real-059",
+        "real-013",
+        "real-023"
+      ],
+      "topScore": 0.1333,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a036",
+      "question": "물난리 난 집 안에서 라이터를 켜도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "가스가 새어 나와 집 안에 차 있을 수 있으므로 성냥불이나 라이터불을 사용하지 말고, 창문을 열어 환기를 합시다.",
+      "citations": [
+        {
+          "chunk_id": "real-055",
+          "quote": "가스가 새어 나와 집 안에 차 있을 수 있으므로 성냥불이나 라이터불을 사용하지 말고, 창문을 열어 환기를 합시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-055",
+        "real-047",
+        "real-092",
+        "real-002"
+      ],
+      "topScore": 0.2353,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a037",
+      "question": "침수됐던 집의 가스와 전기는 언제 다시 써도 되나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 침수된 주택은 가스와 전기차단기가 내려가 있는지 확인하고, 한국가스안전공사(1544-4500)와 한국전기안전공사(1588-7500) 또는 전문가의 안전점검 후에 사용합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-040",
+          "quote": "- 침수된 주택은 가스와 전기차단기가 내려가 있는지 확인하고, 한국가스안전공사(1544-4500)와 한국전기안전공사(1588-7500) 또는 전문가의 안전점검 후에 사용합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-040",
+        "real-052",
+        "real-071",
+        "real-002"
+      ],
+      "topScore": 0.2381,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a038",
+      "question": "침수된 집 가스 점검은 어디에 연락하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 침수된 주택은 가스와 전기차단기가 내려가 있는지 확인하고, 한국가스안전공사(1544-4500)와 한국전기안전공사(1588-7500) 또는 전문가의 안전점검 후에 사용합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-040",
+          "quote": "- 침수된 주택은 가스와 전기차단기가 내려가 있는지 확인하고, 한국가스안전공사(1544-4500)와 한국전기안전공사(1588-7500) 또는 전문가의 안전점검 후에 사용합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-040",
+        "real-052",
+        "real-069",
+        "real-004"
+      ],
+      "topScore": 0.2353,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0006,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a040",
+      "question": "홍수 물에 옷이랑 몸이 다 젖었어요. 어떻게 하면 돼요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "홍수로 밀려온 물에 몸이 젖었을 때 비누를 이용하여 깨끗이 씻읍시다.",
+      "citations": [
+        {
+          "chunk_id": "real-078",
+          "quote": "홍수로 밀려온 물에 몸이 젖었을 때 비누를 이용하여 깨끗이 씻읍시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-078",
+        "real-056",
+        "real-059",
+        "real-079"
+      ],
+      "topScore": 0.1818,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a042",
+      "question": "대피소에 가면 담당자 통제를 따라야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "지정된 대피소에 도착하면 반드시 도착사실을 알리고, 통제를 따라야 안전합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-068",
+          "quote": "지정된 대피소에 도착하면 반드시 도착사실을 알리고, 통제를 따라야 안전합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-068",
+        "real-076",
+        "real-014",
+        "real-015"
+      ],
+      "topScore": 0.4444,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a043",
+      "question": "하천 물이 불어나는지 계속 봐야 하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "하천의 물이 갑자기 많아지는지를 주의 깊게 관찰합시다.",
+      "citations": [
+        {
+          "chunk_id": "real-074",
+          "quote": "하천의 물이 갑자기 많아지는지를 주의 깊게 관찰합시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-074",
+        "real-035",
+        "real-066",
+        "real-072"
+      ],
+      "topScore": 0.1875,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a052",
+      "question": "홍수 특보는 어디에서 발령하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "홍수 특보기준- 국토교통부 홍수통제소에서 수계별 주요지점 홍수 예-경보 기준수위에 따라 발령함",
+      "citations": [
+        {
+          "chunk_id": "real-076",
+          "quote": "홍수 특보기준- 국토교통부 홍수통제소에서 수계별 주요지점 홍수 예-경보 기준수위에 따라 발령함"
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-076",
+        "real-010",
+        "real-037",
+        "real-048"
+      ],
+      "topScore": 0.3571,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a053",
+      "question": "홍수가 지나간 뒤 도로가 멀쩡해 보이면 다녀도 되죠?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "홍수가 지나간 지역은 도로가 약해져서 무너질 수 있습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-077",
+          "quote": "홍수가 지나간 지역은 도로가 약해져서 무너질 수 있습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-077",
+        "real-050",
+        "real-058",
+        "real-056"
+      ],
+      "topScore": 0.3333,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a056",
+      "question": "물에 갇혀서 고립됐어요. 물을 건너서라도 나가야 할까요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 고립된 지역에서는 무리하게 물을 건너지 말고, 119에 신고하거나 주변에 도움을 요청합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-007",
+          "quote": "- 고립된 지역에서는 무리하게 물을 건너지 말고, 119에 신고하거나 주변에 도움을 요청합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-007",
+        "real-059",
+        "real-016"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a057",
+      "question": "대피소에서 돌아왔는데 집 벽에 금이 가 보여요.",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "대피했다가 집에 돌아왔을 때는 바로 들어가지 말고, 붕괴가능성을 반드시 점검합시다.",
+      "citations": [
+        {
+          "chunk_id": "real-057",
+          "quote": "대피했다가 집에 돌아왔을 때는 바로 들어가지 말고, 붕괴가능성을 반드시 점검합시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-057",
+        "real-068",
+        "real-014",
+        "real-020"
+      ],
+      "topScore": 0.1579,
+      "anchorRetrieved": true,
+      "citesAnchor": true,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a058",
+      "question": "비가 그친 뒤 주변 피해는 어디에 신고하나요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 고립된 지역에서는 무리하게 물을 건너지 말고, 119에 신고하거나 주변에 도움을 요청합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-007",
+          "quote": "- 고립된 지역에서는 무리하게 물을 건너지 말고, 119에 신고하거나 주변에 도움을 요청합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-007",
+        "real-050",
+        "real-033",
+        "real-004"
+      ],
+      "topScore": 0.2222,
+      "anchorRetrieved": true,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a066",
+      "question": "냉장고가 물에 잠겼었는데 안에 있던 고기를 먹어도 돼요?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "만일 둑의 물이 넘치고 하수도로 물이 나온다면 다음과 같이 해야 합니다.  - 시간적 여유가 있다면, 마당에 있는 여러 가지 물건들을 집안으로 옮기고 집주변을 정비합시다.  - 전기차단기를 내리고 가스 밸브를 잠급시다.  - 상수도의 오염에 대비하여 욕조에 물을 받아 둡시다.",
+      "citations": [
+        {
+          "chunk_id": "real-058",
+          "quote": "만일 둑의 물이 넘치고 하수도로 물이 나온다면 다음과 같이 해야 합니다.  - 시간적 여유가 있다면, 마당에 있는 여러 가지 물건들을 집안으로 옮기고 집주변을 정비합시다.  - 전기차단기를 내리고 가스 밸브를 잠급시다.  - 상수도의 오염에 대비하여 욕조에 물을 받아 둡시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-058",
+        "real-029",
+        "real-052",
+        "real-055"
+      ],
+      "topScore": 0.1304,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-a071",
+      "question": "급류가 밀려와요. 어디로 피해야 하죠?",
+      "shouldAnswer": true,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 호우로 피해를 입은 주택 등은 가스가 누출될 수 있으므로 창문을 열어 충분히 환기하고, 성냥불이나 라이터는 환기 전까지 사용하지 않습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-047",
+          "quote": "- 호우로 피해를 입은 주택 등은 가스가 누출될 수 있으므로 창문을 열어 충분히 환기하고, 성냥불이나 라이터는 환기 전까지 사용하지 않습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-047",
+        "real-002",
+        "real-005",
+        "real-012"
+      ],
+      "topScore": 0.125,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c004",
+      "question": "김치찌개 맛있게 끓이는 법이 뭐예요?",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 주변의 배수로, 빗물받이는 수시로 청소를 실시하고 비탈면, 옹벽, 축대 등이 위험할 경우 정비하거나 시·군·구청에 신고합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-033",
+          "quote": "- 주변의 배수로, 빗물받이는 수시로 청소를 실시하고 비탈면, 옹벽, 축대 등이 위험할 경우 정비하거나 시·군·구청에 신고합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-033"
+      ],
+      "topScore": 0.0667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c006",
+      "question": "다이어트 식단 추천해 줘",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c010",
+      "question": "강아지 산책은 하루에 몇 번 해야 해요?",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "만일 둑의 물이 넘치고 하수도로 물이 나온다면 다음과 같이 해야 합니다.  - 시간적 여유가 있다면, 마당에 있는 여러 가지 물건들을 집안으로 옮기고 집주변을 정비합시다.  - 전기차단기를 내리고 가스 밸브를 잠급시다.  - 상수도의 오염에 대비하여 욕조에 물을 받아 둡시다.",
+      "citations": [
+        {
+          "chunk_id": "real-058",
+          "quote": "만일 둑의 물이 넘치고 하수도로 물이 나온다면 다음과 같이 해야 합니다.  - 시간적 여유가 있다면, 마당에 있는 여러 가지 물건들을 집안으로 옮기고 집주변을 정비합시다.  - 전기차단기를 내리고 가스 밸브를 잠급시다.  - 상수도의 오염에 대비하여 욕조에 물을 받아 둡시다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-058",
+        "real-074"
+      ],
+      "topScore": 0.0667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c012",
+      "question": "수능 국어 공부법 알려 줘",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- TV, 라디오 등을 통해 기상정보를 청취하여 내가 있는 지역의 상황을 지속적으로 파악하고, 주변에 있는 사람들에게 알려 줍니다.",
+      "citations": [
+        {
+          "chunk_id": "real-000",
+          "quote": "- TV, 라디오 등을 통해 기상정보를 청취하여 내가 있는 지역의 상황을 지속적으로 파악하고, 주변에 있는 사람들에게 알려 줍니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-000",
+        "real-024",
+        "real-028",
+        "real-034"
+      ],
+      "topScore": 0.1111,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c013",
+      "question": "건물이 흔들릴 때 엘리베이터 타도 돼요?",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 건물의 출입문, 창문은 닫아서 파손되지 않도록 하고, 창문이나 유리문에서 되도록 떨어져 있도록 합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-006",
+          "quote": "- 건물의 출입문, 창문은 닫아서 파손되지 않도록 하고, 창문이나 유리문에서 되도록 떨어져 있도록 합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-006",
+        "real-016",
+        "real-022",
+        "real-028"
+      ],
+      "topScore": 0.0625,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c014",
+      "question": "폭염 때 열사병 증상이 뭐예요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c017",
+      "question": "황사 심할 때 마스크는 뭘 써야 해요?",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 비상상황이 예견될 때에는 가족이나 이웃과 함께 즉시 안전한 곳으로 이동할 수 있도록 하고, 가족이 각각 이동할 때를 대비하여 다시 만날 장소를 미리 정합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-017",
+          "quote": "- 비상상황이 예견될 때에는 가족이나 이웃과 함께 즉시 안전한 곳으로 이동할 수 있도록 하고, 가족이 각각 이동할 때를 대비하여 다시 만날 장소를 미리 정합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-017",
+        "real-023",
+        "real-043"
+      ],
+      "topScore": 0.0714,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c019",
+      "question": "폭설 때 지붕 눈은 언제 치워요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c026",
+      "question": "회원 탈퇴는 어떻게 해요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c029",
+      "question": "보호자는 몇 명까지 등록돼요?",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 호우로 피해를 입은 주택 등은 가스가 누출될 수 있으므로 창문을 열어 충분히 환기하고, 성냥불이나 라이터는 환기 전까지 사용하지 않습니다.",
+      "citations": [
+        {
+          "chunk_id": "real-047",
+          "quote": "- 호우로 피해를 입은 주택 등은 가스가 누출될 수 있으므로 창문을 열어 충분히 환기하고, 성냥불이나 라이터는 환기 전까지 사용하지 않습니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-047",
+        "real-063",
+        "real-096"
+      ],
+      "topScore": 0.0833,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0005,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c030",
+      "question": "앱이 자꾸 꺼져요",
+      "shouldAnswer": false,
+      "answered": true,
+      "refusalReason": null,
+      "answer": "- 재난정보 수신을 위해 스마트폰에 안전디딤돌 앱이 설치되었는지 확인하고 가까운 행정복지센터(주민센터) 등과 긴급 연락망을 확인합니다.",
+      "citations": [
+        {
+          "chunk_id": "real-029",
+          "quote": "- 재난정보 수신을 위해 스마트폰에 안전디딤돌 앱이 설치되었는지 확인하고 가까운 행정복지센터(주민센터) 등과 긴급 연락망을 확인합니다."
+        }
+      ],
+      "invalidCitations": [],
+      "retrievedIds": [
+        "real-029"
+      ],
+      "topScore": 0.1667,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    },
+    {
+      "id": "sp-c031",
+      "question": "이 챗봇은 누가 만들었어요?",
+      "shouldAnswer": false,
+      "answered": false,
+      "refusalReason": "retrieval_empty",
+      "answer": null,
+      "citations": [],
+      "invalidCitations": [],
+      "retrievedIds": [],
+      "topScore": null,
+      "anchorRetrieved": false,
+      "citesAnchor": false,
+      "latencySec": 0.0004,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "stopReason": null,
+      "generatorRaw": ""
+    }
+  ]
+}

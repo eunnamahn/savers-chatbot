@@ -30,6 +30,7 @@ for extra in (REPO / "baseline", REPO / "eval" / "baseline", REPO / "src", REPO 
 
 from false_refusal_set import REAL_CORPUS, load_cases  # noqa: E402
 from metrics import percentile, summarize  # noqa: E402
+from service_probe import load_split  # noqa: E402
 
 from savers_chatbot.config import LLM_VARIANTS, VARIANTS, build_pipeline  # noqa: E402
 from savers_chatbot.generation import PROMPT_VERSION  # noqa: E402
@@ -38,21 +39,33 @@ from savers_chatbot.generation import PROMPT_VERSION  # noqa: E402
 PRICES = {"claude-haiku-5-5": (0.10, 0.50), "claude-sonnet-5-5": (2.0, 10.0)}
 
 
-def run(variant: str, model: str) -> dict:
+def _cases(probe: str, split: str | None):
+    """(id, question, shouldAnswer, anchor 판정 함수) 목록. 팀·서비스 프로브를 같은 모양으로."""
+    if probe == "team":
+        out = []
+        for c in load_cases():
+            anchor = c.anchor_for(REAL_CORPUS)
+            out.append((c.id, c.question, c.should_answer, lambda t, a=anchor: bool(a) and a in t))
+        return out, "team chat_answerable_v0 (34)"
+    cases = load_split(split)
+    label = f"service_probe_v1 {split} ({len(cases)})"
+    return [(c.id, c.question, c.should_answer, c.anchor_in) for c in cases], label
+
+
+def run(variant: str, model: str, probe: str = "team", split: str | None = None) -> dict:
     pipeline = build_pipeline(variant, model=model)
-    cases = load_cases()
+    cases, probe_label = _cases(probe, split)
     rows = []
-    for case in cases:
+    for case_id, question, should_answer, anchor_in in cases:
         start = time.perf_counter()
-        result = pipeline.answer(case.question)
+        result = pipeline.answer(question)
         latency = time.perf_counter() - start
-        anchor = case.anchor_for(REAL_CORPUS)
-        anchor_ids = {c.id for c in result.retrieved if anchor and anchor in c.text}
+        anchor_ids = {c.id for c in result.retrieved if anchor_in(c.text)}
         rows.append(
             {
-                "id": case.id,
-                "question": case.question,
-                "shouldAnswer": case.should_answer,
+                "id": case_id,
+                "question": question,
+                "shouldAnswer": should_answer,
                 "answered": result.answered,
                 "refusalReason": result.refusal_reason,
                 "answer": result.answer,
@@ -92,7 +105,7 @@ def run(variant: str, model: str) -> dict:
         "variant": variant,
         "model": model if llm_used else None,
         "promptVersion": PROMPT_VERSION if llm_used else None,
-        "probe": "team chat_answerable_v0 (34)",
+        "probe": probe_label,
         "topK": pipeline.top_k,
         "retriever": type(pipeline.retriever).__name__,
         "summary": {
@@ -129,16 +142,26 @@ def main() -> int:
     parser.add_argument("--variant", choices=VARIANTS, required=True)
     parser.add_argument("--model", default="claude-haiku-5-5")
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--probe", choices=["team", "service"], default="team")
+    parser.add_argument("--split", choices=["tune", "test"],
+                        help="서비스 프로브 분할. test는 최종 보고 때 변형마다 한 번만")
+    parser.add_argument("--final", action="store_true",
+                        help="--split test 실행을 확인한다 (실수로 시험용을 보는 것을 막음)")
     args = parser.parse_args()
 
-    report = run(args.variant, args.model)
+    if args.probe == "service" and not args.split:
+        parser.error("--probe service에는 --split tune|test가 필요합니다")
+    if args.split == "test" and not args.final:
+        parser.error("시험용은 최종 보고 때 한 번만 봅니다. 정말이면 --final을 붙이세요")
+    report = run(args.variant, args.model, args.probe, args.split)
     pipeline_k = report["topK"]
-    out = args.out or REPO / "eval" / "results" / args.variant.split("-")[0] / f"probe-{args.variant}.json"
+    suffix = "" if args.probe == "team" else f"-service-{args.split}"
+    out = args.out or REPO / "eval" / "results" / args.variant.split("-")[0] / f"probe-{args.variant}{suffix}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     s = report["summary"]
-    print(f"[{args.variant}] 모델 {report['model'] or '-'} · 프로브 34건")
+    print(f"[{args.variant}] 모델 {report['model'] or '-'} · 프로브 {report['probe']}")
     print(f"  부당 거절      {_fmt(s['falseRefusal'])}  원인 {s['falseRefusalByReason']}")
     print(f"  과소거절       {_fmt(s['underRefusal'])}")
     print(f"  엉뚱 근거 답변 {_fmt(s['answeredWithoutAnchorRetrieved'])}")
