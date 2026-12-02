@@ -40,7 +40,9 @@ def test_split_is_frozen_and_matches_probe():
 
 
 def test_hash_ignores_crlf(tmp_path):
-    lf = PROBE_PATH.read_bytes()
-    crlf = tmp_path / "p.jsonl"
-    crlf.write_bytes(lf.replace(b"\n", b"\r\n"))
-    assert file_sha256(crlf) == file_sha256()
+    # 받은 파일이 이미 CRLF일 수 있으니(Windows) 먼저 LF로 맞춘 뒤 두 형태를 만든다.
+    lf_bytes = PROBE_PATH.read_bytes().replace(b"\r\n", b"\n")
+    lf, crlf = tmp_path / "lf.jsonl", tmp_path / "crlf.jsonl"
+    lf.write_bytes(lf_bytes)
+    crlf.write_bytes(lf_bytes.replace(b"\n", b"\r\n"))
+    assert file_sha256(lf) == file_sha256(crlf) == file_sha256()
