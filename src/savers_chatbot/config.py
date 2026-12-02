@@ -9,6 +9,7 @@ from savers_chatbot.pipeline import Pipeline
 from savers_chatbot.retrieval import TeamBigramRetriever
 
 S2_CACHE = REPO_ROOT / "eval" / "cache" / "s2-retrieval-team-probe.json"
+S2_CACHE_DIR = REPO_ROOT / "eval" / "cache"
 
 VARIANTS = ("s1", "s1-echo", "s2", "s2-cached", "s2-echo")
 LLM_VARIANTS = {"s1", "s2", "s2-cached"}
@@ -34,7 +35,7 @@ def build_pipeline(variant: str, *, model: str = "claude-haiku-5-5") -> Pipeline
         else:
             from savers_chatbot.hybrid import CachedRetriever
 
-            retriever = CachedRetriever(S2_CACHE, chunks())
+            retriever = CachedRetriever(sorted(S2_CACHE_DIR.glob("s2-retrieval-*.json")), chunks())
         generator = EchoGenerator() if variant == "s2-echo" else llm()
         return Pipeline(retriever, FixedThreshold(0.0), generator)
     raise ValueError(f"unknown variant: {variant} (choices: {VARIANTS})")

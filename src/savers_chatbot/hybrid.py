@@ -155,12 +155,16 @@ class CachedRetriever:
     캐시에 없는 질문이면 KeyError로 멈춘다(조용히 빈 결과를 내면 거절로 집계된다).
     """
 
-    def __init__(self, path: Path, chunks: list[Chunk]) -> None:
-        data = json.loads(Path(path).read_text(encoding="utf-8"))
-        if data["corpusFingerprint"] != corpus_fingerprint(chunks):
-            raise ValueError("검색 캐시가 현재 코퍼스와 다릅니다. 캐시를 다시 만드세요.")
-        self.meta = {k: v for k, v in data.items() if k != "results"}
-        self._results = data["results"]
+    def __init__(self, paths: Path | list[Path], chunks: list[Chunk]) -> None:
+        paths = [paths] if isinstance(paths, (str, Path)) else list(paths)
+        fingerprint = corpus_fingerprint(chunks)
+        self.meta, self._results = [], {}
+        for path in paths:
+            data = json.loads(Path(path).read_text(encoding="utf-8"))
+            if data["corpusFingerprint"] != fingerprint:
+                raise ValueError(f"검색 캐시가 현재 코퍼스와 다릅니다: {path}. 캐시를 다시 만드세요.")
+            self.meta.append({k: v for k, v in data.items() if k != "results"})
+            self._results.update(data["results"])
         self._by_id = {c.id: c for c in chunks}
 
     def search(self, question: str, *, top_k: int) -> list[Chunk]:

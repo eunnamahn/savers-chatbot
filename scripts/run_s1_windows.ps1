@@ -1,9 +1,13 @@
 ﻿# SAVERS 챗봇 LLM 프로브 실행 (Windows PowerShell 5.1)
-# 사용법: 저장소 폴더에서  powershell -ExecutionPolicy Bypass -File scripts\run_s1_windows.ps1 [-Variant s2-cached]
+# 사용법: 저장소 폴더에서  powershell -ExecutionPolicy Bypass -File scripts\run_s1_windows.ps1 [-Variant s2-cached] [-Probe service-tune]
 #   s1 = 문자 bigram + LLM (기본), s2-cached = BGE-M3+BM25 검색(미리 계산해 커밋한 결과) + LLM
 # API 키는 화면에 표시되지 않게 입력받고, 이 창의 환경 변수에만 잠깐 두었다가 지운다. 파일로 저장하지 않는다.
 # PowerShell 5.1은 Stop일 때 네이티브 명령의 stderr 출력만으로도 멈춘다. 실패는 $LASTEXITCODE로 직접 확인한다.
-param([ValidateSet("s1", "s2-cached")][string]$Variant = "s1")
+param(
+    [ValidateSet("s1", "s2-cached")][string]$Variant = "s1",
+    # team = 팀 프로브 34건, service-tune = 서비스 프로브 조정용 34건 (시험용은 이 스크립트로 돌리지 않음)
+    [ValidateSet("team", "service-tune")][string]$Probe = "team"
+)
 $ErrorActionPreference = "Continue"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $env:PYTHONIOENCODING = "utf-8"
@@ -63,7 +67,8 @@ $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)
 try {
     $env:ANTHROPIC_API_KEY = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr)
     # 4) 실행: 34건, Haiku 5.5, 예상 비용 1~2센트
-    & $py eval\run_probe.py --variant $Variant
+    if ($Probe -eq "team") { & $py eval\run_probe.py --variant $Variant }
+    else { & $py eval\run_probe.py --variant $Variant --probe service --split tune }
     if ($LASTEXITCODE -ne 0) { throw "$Variant 실행 실패" }
 }
 finally {
@@ -73,5 +78,6 @@ finally {
 
 Write-Host ""
 $folder = $Variant.Split("-")[0]
-Write-Host "완료. 결과 파일: eval\results\$folder\probe-$Variant.json"
+$suffix = if ($Probe -eq "team") { "" } else { "-service-tune" }
+Write-Host "완료. 결과 파일: eval\results\$folder\probe-$Variant$suffix.json"
 Write-Host "이 파일만 커밋해서 올리거나, 위 요약 출력을 Claude에게 보여 주세요. 키는 어디에도 저장되지 않았습니다."
