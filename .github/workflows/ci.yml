@@ -17,3 +17,16 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: python -m pytest -q
       - run: python eval/run_probe.py --variant s1-echo --out /tmp/probe-s1-echo.json
+
+  docker:
+    # 이미지 빌드와 기동만 확인한다. 모델(2.3GB)은 받지 않도록 SAVERS_EAGER=0.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t savers-chatbot .
+      - run: |
+          docker run -d --name svc -p 8000:8000 -e SAVERS_EAGER=0 savers-chatbot
+          for i in $(seq 1 30); do curl -sf localhost:8000/healthz && break; sleep 2; done
+          curl -sf localhost:8000/healthz | grep '"ok":true'
+          curl -sf localhost:8000/v1/info
+          docker logs svc

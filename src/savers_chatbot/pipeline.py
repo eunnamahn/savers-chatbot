@@ -8,7 +8,7 @@ from savers_chatbot.abstain import Abstainer
 from savers_chatbot.citations import split_citations
 from savers_chatbot.generation import Generator
 from savers_chatbot.retrieval import Retriever
-from savers_chatbot.schema import Answer
+from savers_chatbot.schema import Answer, Chunk
 
 
 @dataclass
@@ -20,11 +20,19 @@ class Pipeline:
 
     def answer(self, question: str) -> Answer:
         chunks = self.retriever.search(question, top_k=self.top_k)
+        gate = self.gate(question, chunks)
+        return gate if gate is not None else self.generate_checked(question, chunks)
+
+    def gate(self, question: str, chunks: list[Chunk]) -> Answer | None:
+        """생성 전에 막을지. 막으면 거절 Answer, 통과면 None."""
         if not chunks:
             return Answer(None, [], "retrieval_empty", chunks)
         if self.abstainer.should_abstain(question, chunks):
             return Answer(None, [], "abstain", chunks)
+        return None
 
+    def generate_checked(self, question: str, chunks: list[Chunk]) -> Answer:
+        """생성 → 인용 검증 → (실패 시) 거절. API 스트림이 검색과 따로 부를 수 있게 분리."""
         draft = self.generator.generate(question, chunks)
         trace = {"usage": draft.usage, "generator_raw": draft.raw, "stop_reason": draft.stop_reason}
         if not draft.answerable:

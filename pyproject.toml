@@ -12,8 +12,9 @@ dependencies = ["pydantic>=2.0.0"]
 [project.optional-dependencies]
 llm = ["anthropic>=0.40"]
 # S2 dense 검색 (BGE-M3 ONNX, PyTorch 불필요). 모델은 처음 실행 때 약 2.3GB 내려받는다.
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.29"]
 rag = ["onnxruntime>=1.18", "tokenizers>=0.19", "huggingface_hub>=0.23", "numpy>=1.26"]
-dev = ["pytest>=8.0.0", "anthropic>=0.40"]
+dev = ["pytest>=8.0.0", "anthropic>=0.40", "fastapi>=0.110", "httpx>=0.27"]
 
 [tool.setuptools.packages.find]
 # src/savers_chatbot = 이 저장소 구현, baseline/ai_engine = 팀 엔진(B0, 수정 금지, NOTICE.md)
