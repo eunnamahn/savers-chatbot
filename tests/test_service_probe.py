@@ -37,3 +37,10 @@ def test_split_is_frozen_and_matches_probe():
     assert {"tune": split["tune"], "test": split["test"]} == make_split(load_all())
     assert not set(split["tune"]) & set(split["test"])
     assert len(load_split("tune")) == 34 and len(load_split("test")) == 74
+
+
+def test_hash_ignores_crlf(tmp_path):
+    lf = PROBE_PATH.read_bytes()
+    crlf = tmp_path / "p.jsonl"
+    crlf.write_bytes(lf.replace(b"\n", b"\r\n"))
+    assert file_sha256(crlf) == file_sha256()

@@ -5,3 +5,5 @@ __pycache__/
 eval/results/*/raw/
 .pytest_cache/
 *.egg-info/
+build/
+dist/

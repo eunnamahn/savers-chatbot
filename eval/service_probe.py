@@ -47,7 +47,8 @@ class ProbeCase:
 
 
 def file_sha256(path: Path = PROBE_PATH) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    """줄바꿈을 LF로 맞춘 뒤의 해시. Windows git이 CRLF로 바꿔 받아도 같은 값이 나오게 한다."""
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def load_all(path: Path = PROBE_PATH) -> list[ProbeCase]:
