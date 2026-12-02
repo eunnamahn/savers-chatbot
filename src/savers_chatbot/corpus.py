@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import os
 from functools import lru_cache
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-CORPUS_PATH = REPO_ROOT / "data" / "flood_action_manual.csv"
+# 설치형(Docker 등)에서는 패키지가 저장소 밖에 있으므로 SAVERS_CORPUS로 위치를 준다.
+CORPUS_PATH = Path(os.environ.get("SAVERS_CORPUS", REPO_ROOT / "data" / "flood_action_manual.csv"))
 
 
 @lru_cache(maxsize=1)

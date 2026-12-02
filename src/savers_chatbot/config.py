@@ -11,7 +11,7 @@ from savers_chatbot.retrieval import TeamBigramRetriever
 S2_CACHE = REPO_ROOT / "eval" / "cache" / "s2-retrieval-team-probe.json"
 S2_CACHE_DIR = REPO_ROOT / "eval" / "cache"
 
-VARIANTS = ("s1", "s1-echo", "s2", "s2-cached", "s2-echo")
+VARIANTS = ("s1", "s1-echo", "s2", "s2-cached", "s2-echo", "s2-live-echo")
 LLM_VARIANTS = {"s1", "s2", "s2-cached"}
 
 
@@ -25,6 +25,11 @@ def build_pipeline(variant: str, *, model: str = "claude-haiku-5-5") -> Pipeline
     if variant == "s1-echo":
         # S1과 같은 배선에 LLM 대신 결정적 생성기. CI 회귀 기준.
         return Pipeline(TeamBigramRetriever(), FixedThreshold(0.0), EchoGenerator())
+    if variant == "s2-live-echo":
+        # 키 없는 데모·Docker 점검용: 실제 하이브리드 검색 + 판단 없는 생성기.
+        from savers_chatbot.hybrid import HybridRetriever
+
+        return Pipeline(HybridRetriever(chunks()), FixedThreshold(0.0), EchoGenerator())
     if variant in {"s2", "s2-cached", "s2-echo"}:
         # BGE-M3 + BM25 (RRF) + 실제 LLM. 보류 임계값은 아직 끔(0.0): 값은 새 서비스 프로브의
         # 조정용 분할에서 정한다. 그 전까지 「답할지」는 생성기 판단과 인용 검증이 정한다.

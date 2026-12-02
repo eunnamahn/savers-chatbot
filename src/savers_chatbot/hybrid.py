@@ -85,8 +85,11 @@ class OnnxBgeM3:
         from huggingface_hub import snapshot_download
         from tokenizers import Tokenizer
 
+        import os
+
         root = Path(
             local_dir
+            or os.environ.get("BGE_M3_DIR")  # 이미 받아 둔 모델 폴더 (Docker 볼륨 등)
             or snapshot_download(DENSE_MODEL, allow_patterns=["onnx/*", "1_Pooling/config.json"])
         )
         self.tokenizer = Tokenizer.from_file(str(root / "onnx" / "tokenizer.json"))

@@ -31,6 +31,19 @@ pip install -e ".[rag]" && python scripts/build_retrieval_cache.py   # S2 검색
 
 Windows에서는 `scripts\run_s1_windows.ps1`이 키를 화면에 표시하지 않고 입력받아 S1을 돌립니다.
 
+## 서비스 실행
+
+```bash
+pip install -e ".[llm,rag,api]"
+SAVERS_VARIANT=s2 ANTHROPIC_API_KEY=... uvicorn savers_chatbot.api:app   # 키 없이 점검: SAVERS_VARIANT=s2-live-echo
+curl -X POST localhost:8000/v1/answer -H 'content-type: application/json' -d '{"question":"하수구에서 물이 역류해요"}'
+```
+
+- `POST /v1/answer`: 답(또는 거절 안내), 인용(청크 id, 원문 구절, 절 제목), 거절 원인, 응답 시간
+- `POST /v1/answer/stream`: SSE. `retrieved` → `generating` → `result`. 답은 인용 검증이 끝난 뒤 한 번에 보낸다(검증 전 문장을 흘리지 않으려고)
+- `GET /healthz` (`ready`: 검색 모델 적재 완료), `GET /v1/info`
+- Docker: `docker build -t savers-chatbot . && docker run -p 8000:8000 -e ANTHROPIC_API_KEY -v savers-models:/models savers-chatbot`. BGE-M3는 첫 기동 때 볼륨에 받는다.
+
 ## 구조
 
 `src/savers_chatbot/`: 검색(`Retriever`) → 보류(`Abstainer`) → 생성(`Generator`) → 인용 검증 → 거절. 각 단계는 프로토콜이라 변형마다 바꿔 끼웁니다. `baseline/ai_engine/`은 팀 엔진(B0) 원본으로, 비교 기준으로만 씁니다.
