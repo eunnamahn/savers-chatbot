@@ -11,6 +11,10 @@ from savers_chatbot.retrieval import TeamBigramRetriever
 S2_CACHE = REPO_ROOT / "eval" / "cache" / "s2-retrieval-team-probe.json"
 S2_CACHE_DIR = REPO_ROOT / "eval" / "cache"
 
+# S2 보류 임계값: BGE-M3 코사인(상위 4 중 최댓값). 서비스 프로브 조정용 34건에서만 골랐다
+# (eval/tune_abstain.py, eval/results/s2/ABSTAIN_TUNING.md). 규칙: 조정용 답할 질문의 최솟값 - 0.10, 0.01 내림.
+S2_ABSTAIN = FixedThreshold(0.38, signal="dense")
+
 VARIANTS = ("s1", "s1-echo", "s2", "s2-cached", "s2-echo", "s2-live-echo")
 LLM_VARIANTS = {"s1", "s2", "s2-cached"}
 
@@ -29,10 +33,9 @@ def build_pipeline(variant: str, *, model: str = "claude-haiku-5-5") -> Pipeline
         # 키 없는 데모·Docker 점검용: 실제 하이브리드 검색 + 판단 없는 생성기.
         from savers_chatbot.hybrid import HybridRetriever
 
-        return Pipeline(HybridRetriever(chunks()), FixedThreshold(0.0), EchoGenerator())
+        return Pipeline(HybridRetriever(chunks()), S2_ABSTAIN, EchoGenerator())
     if variant in {"s2", "s2-cached", "s2-echo"}:
-        # BGE-M3 + BM25 (RRF) + 실제 LLM. 보류 임계값은 아직 끔(0.0): 값은 새 서비스 프로브의
-        # 조정용 분할에서 정한다. 그 전까지 「답할지」는 생성기 판단과 인용 검증이 정한다.
+        # BGE-M3 + BM25 (RRF) + 실제 LLM + dense 코사인 고정 임계값(S2_ABSTAIN).
         if variant == "s2":
             from savers_chatbot.hybrid import HybridRetriever
 
@@ -42,5 +45,5 @@ def build_pipeline(variant: str, *, model: str = "claude-haiku-5-5") -> Pipeline
 
             retriever = CachedRetriever(sorted(S2_CACHE_DIR.glob("s2-retrieval-*.json")), chunks())
         generator = EchoGenerator() if variant == "s2-echo" else llm()
-        return Pipeline(retriever, FixedThreshold(0.0), generator)
+        return Pipeline(retriever, S2_ABSTAIN, generator)
     raise ValueError(f"unknown variant: {variant} (choices: {VARIANTS})")

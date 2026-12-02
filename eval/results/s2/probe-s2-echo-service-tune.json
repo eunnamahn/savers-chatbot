@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:52:57.856423+00:00",
+  "generatedAt": "2026-12-02T19:20:50.601816+00:00",
   "variant": "s2-echo",
   "model": null,
   "promptVersion": null,
@@ -18,11 +18,11 @@
     },
     "falseRefusalByReason": {},
     "underRefusal": {
-      "count": 12,
+      "count": 10,
       "n": 12,
-      "rate": 1.0,
+      "rate": 0.8333333333333334,
       "ci95": [
-        1.0,
+        0.5833333333333334,
         1.0
       ]
     },
@@ -54,8 +54,8 @@
       ]
     },
     "citationFaithfulness": {
-      "count": 34,
-      "n": 34,
+      "count": 32,
+      "n": 32,
       "rate": 1.0,
       "ci95": [
         1.0,
@@ -65,7 +65,7 @@
     "answeredCount": 22,
     "latencySec": {
       "p50": 0.0,
-      "p95": 0.0
+      "p95": 0.0001
     },
     "costUsd": {
       "total": 0.0,
@@ -96,7 +96,7 @@
       "topScore": 0.032787,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0,
+      "latencySec": 0.0001,
       "inputTokens": 0,
       "outputTokens": 0,
       "stopReason": null,
@@ -154,7 +154,7 @@
       "topScore": 0.032266,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0,
+      "latencySec": 0.0001,
       "inputTokens": 0,
       "outputTokens": 0,
       "stopReason": null,
@@ -473,7 +473,7 @@
       "topScore": 0.032787,
       "anchorRetrieved": true,
       "citesAnchor": true,
-      "latencySec": 0.0,
+      "latencySec": 0.0001,
       "inputTokens": 0,
       "outputTokens": 0,
       "stopReason": null,
@@ -715,15 +715,10 @@
       "id": "sp-c004",
       "question": "김치찌개 맛있게 끓이는 법이 뭐예요?",
       "shouldAnswer": false,
-      "answered": true,
-      "refusalReason": null,
-      "answer": "- 가정의 하수구나 집 주변의 배수구를 미리 점검하고 막힌 곳은 뚫어야 합니다.",
-      "citations": [
-        {
-          "chunk_id": "real-003",
-          "quote": "- 가정의 하수구나 집 주변의 배수구를 미리 점검하고 막힌 곳은 뚫어야 합니다."
-        }
-      ],
+      "answered": false,
+      "refusalReason": "abstain",
+      "answer": null,
+      "citations": [],
       "invalidCitations": [],
       "retrievedIds": [
         "real-003",
@@ -1034,15 +1029,10 @@
       "id": "sp-c031",
       "question": "이 챗봇은 누가 만들었어요?",
       "shouldAnswer": false,
-      "answered": true,
-      "refusalReason": null,
-      "answer": "- TV, 라디오, 인터넷, 스마트폰의 안전디딤돌 앱 등으로 기상상황을 미리 파악하여 가족과 주변 사람들과 함께 공유하고 대비합니다.",
-      "citations": [
-        {
-          "chunk_id": "real-001",
-          "quote": "- TV, 라디오, 인터넷, 스마트폰의 안전디딤돌 앱 등으로 기상상황을 미리 파악하여 가족과 주변 사람들과 함께 공유하고 대비합니다."
-        }
-      ],
+      "answered": false,
+      "refusalReason": "abstain",
+      "answer": null,
+      "citations": [],
       "invalidCitations": [],
       "retrievedIds": [
         "real-001",

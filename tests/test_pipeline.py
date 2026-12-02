@@ -69,3 +69,14 @@ def test_invalid_citations_are_dropped_but_answer_kept():
 def test_truncation_has_its_own_reason():
     a, _ = run([CHUNK], Draft(False, None, raw='{"answerable": true, "answer": "높', parse_error=True, stop_reason="max_tokens"))
     assert a.refusal_reason == "generator_truncated" and a.generator_raw.startswith("{")
+
+
+def test_dense_signal_threshold_uses_max_over_chunks():
+    import pytest
+
+    lo = Chunk(id="a", text="x", score=0.03, signals={"dense": 0.31})
+    hi = Chunk(id="b", text="y", score=0.02, signals={"dense": 0.52})
+    t = FixedThreshold(0.38, signal="dense")
+    assert t.should_abstain("q", [lo]) and not t.should_abstain("q", [lo, hi])
+    with pytest.raises(ValueError):
+        t.should_abstain("q", [Chunk(id="c", text="z", score=0.1)])
