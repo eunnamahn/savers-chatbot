@@ -19,16 +19,25 @@ class Abstainer(Protocol):
 
 @dataclass(frozen=True)
 class FixedThreshold:
-    """상위 1위 점수가 `min_top_score` 미만이면 보류.
+    """검색 결과의 점수가 `min_top_score` 미만이면 보류.
 
-    점수 척도는 검색기마다 다르다(bigram 겹침 비율, RRF 점수 등). 그래서 값은 검색기와
-    한 쌍으로 설정한다. 기본값 0.0은 「검색기가 돌려준 것은 통과」로, B0·S1에서는 팀 검색기의
-    자체 문턱(0.05)만 작동해 B0와 같은 조건이 된다.
+    - `signal=None`: 1위 청크의 `score`를 본다. 검색기마다 척도가 다르다(bigram 겹침 비율 등).
+      기본값 0.0은 「검색기가 돌려준 것은 통과」로, B0·S1에서는 팀 검색기의 자체 문턱(0.05)만 작동한다.
+    - `signal="dense"`: 상위 k 청크의 BGE-M3 코사인 중 최댓값을 본다. S2의 `score`는 RRF 순위 점수라
+      관련도가 아니어서, 하이브리드 검색에서는 이 신호를 쓴다.
     """
 
     min_top_score: float = 0.0
+    signal: str | None = None
 
     def should_abstain(self, question: str, chunks: list[Chunk]) -> bool:
         if not chunks:
             return True
-        return chunks[0].score < self.min_top_score
+        if self.signal is None:
+            value = chunks[0].score
+        else:
+            values = [c.signals[self.signal] for c in chunks if self.signal in c.signals]
+            if not values:  # 신호가 없는 검색기와 잘못 짝지은 설정. 조용히 통과시키지 않는다.
+                raise ValueError(f"검색 결과에 '{self.signal}' 신호가 없습니다")
+            value = max(values)
+        return value < self.min_top_score
