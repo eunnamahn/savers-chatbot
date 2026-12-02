@@ -134,7 +134,7 @@ def _fmt(s: dict) -> str:
     if s["rate"] is None:
         return "측정 불가"
     lo, hi = s["ci95"]
-    return f"{s['count']}/{s['n']} ({s['rate']:.1%}, 95% [{lo:.1%}, {hi:.1%}])"
+    return f"{s['count']}/{s['n']} ({s['rate']:.1%}, 95% 윌슨 [{lo:.1%}, {hi:.1%}])"
 
 
 def main() -> int:
